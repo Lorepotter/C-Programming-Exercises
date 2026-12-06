@@ -1,4 +1,4 @@
-# ES.63_Elaborato_Tris
+# ES.63_GiocoTris
 ## Versione italiana
 
 ### Descrizione
@@ -23,8 +23,8 @@ Matrici di caratteri, funzioni, cicli, condizioni, validazione degli indici, alt
 
 ### File presenti nella cartella
 
-- ES.63_Elaborato_Tris.c: codice sorgente in linguaggio C.
-- ES.63_Elaborato_Tris.exe: programma eseguibile per Windows.
+- ES.63_GiocoTris.c: codice sorgente in linguaggio C.
+- ES.63_GiocoTris.exe: programma eseguibile per Windows.
 
 ### Compilazione
 
@@ -33,7 +33,7 @@ Matrici di caratteri, funzioni, cicli, condizioni, validazione degli indici, alt
 #### Comando con il nome del file
 
 ```
-gcc -Wall -Wextra -std=c11 ES.63_Elaborato_Tris.c -o ES.63_Elaborato_Tris.exe
+gcc -Wall -Wextra -std=c11 ES.63_GiocoTris.c -o ES.63_GiocoTris.exe
 ```
 
 **Da terminale MSYS2 UCRT64:**
@@ -41,10 +41,9 @@ gcc -Wall -Wextra -std=c11 ES.63_Elaborato_Tris.c -o ES.63_Elaborato_Tris.exe
 #### Comando con variabile
 
 ```
-nome="ES.63_Elaborato_Tris"
+nome="ES.63_GiocoTris"
 gcc -Wall -Wextra -std=c11 "$nome.c" -o "$nome.exe"
 ```
-
 
 ### Esecuzione
 
@@ -53,7 +52,7 @@ gcc -Wall -Wextra -std=c11 "$nome.c" -o "$nome.exe"
 #### Comando con il nome del file
 
 ```
-./ES.63_Elaborato_Tris.exe
+./ES.63_GiocoTris.exe
 ```
 
 **Da terminale MSYS2 UCRT64:**
@@ -79,7 +78,7 @@ Esercitazione
 
 ## English version
 
-### ES.63_Elaborato_Tris
+### ES.63_GiocoTris
 
 ### Description
 
@@ -103,8 +102,8 @@ Character matrices, functions, loops, conditions, index validation, turn alterna
 
 ### Files in this folder
 
-- ES.63_Elaborato_Tris.c: C source code.
-- ES.63_Elaborato_Tris.exe: Windows executable.
+- ES.63_GiocoTris.c: C source code.
+- ES.63_GiocoTris.exe: Windows executable.
 
 ### Compilation
 
@@ -113,7 +112,7 @@ Character matrices, functions, loops, conditions, index validation, turn alterna
 #### Compile using the file name
 
 ```
-gcc -Wall -Wextra -std=c11 ES.63_Elaborato_Tris.c -o ES.63_Elaborato_Tris.exe
+gcc -Wall -Wextra -std=c11 ES.63_GiocoTris.c -o ES.63_GiocoTris.exe
 ```
 
 **From the MSYS2 UCRT64 terminal:**
@@ -121,7 +120,7 @@ gcc -Wall -Wextra -std=c11 ES.63_Elaborato_Tris.c -o ES.63_Elaborato_Tris.exe
 #### Compile using a variable
 
 ```
-name="ES.63_Elaborato_Tris"
+name="ES.63_GiocoTris"
 gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
 ```
 
@@ -130,7 +129,7 @@ gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
 **From the Visual Studio Code PowerShell terminal:**
 
 ```
-./ES.63_Elaborato_Tris.exe
+./ES.63_GiocoTris.exe
 ```
 
 **From the MSYS2 UCRT64 terminal:**
@@ -149,3 +148,5 @@ gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
 ### Category
 
 Exercise
+
+

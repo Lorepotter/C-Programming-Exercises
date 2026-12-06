@@ -167,7 +167,7 @@ ES.59_GestioneElencoCognomi                             Esercitazione
 ES.60_TrasformazioneGeometrica                          Esercitazione
 ES.61_CalcoloPerimetroTriangolo                         Esercitazione
 ES.62_OrarioPrecedenteSuccessivo                        Esercitazione
-ES.63_Elaborato_Tris                                    Esercitazione
+ES.63_GiocoTris                                    Esercitazione
 
 ES.64_PariDispariDa100                  Esercizio di programmazione      
 ES.65_Generazione5NumeriNegativi        Esercizio di programmazione
@@ -356,7 +356,7 @@ The collection is organized into separate folders, one for each exercise. Each f
 | `ES.60_TrasformazioneGeometrica` | Exercise |
 | `ES.61_CalcoloPerimetroTriangolo` | Exercise |
 | `ES.62_OrarioPrecedenteSuccessivo` | Exercise |
-| `ES.63_Elaborato_Tris` | Exercise |
+| `ES.63_GiocoTris` | Exercise |
 | `ES.64_PariDispariDa100` | Programming exercise |
 | `ES.65_Generazione5NumeriNegativi` | Programming exercise |
 | `ES.66_InversioneFraseMaiuscoleMinuscole` | Programming exercise |
@@ -372,5 +372,6 @@ The programs were compiled with GCC in the MSYS2 UCRT64 environment, using the I
 The `.exe` files are intended for Windows and are provided alongside their corresponding source files so that the programs can be reviewed and run without recompilation.
 
 The `.c` source code is the primary reference for studying, reviewing and recompiling the programs.
+
 
 
