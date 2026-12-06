@@ -1,5 +1,7 @@
-# Elementi di Informatica e Programmazione – Linguaggio C
+# C Programming Exercises Collection
 ## Versione italiana
+
+### Elementi di Informatica e Programmazione – Linguaggio C
 
 Raccolta di esercizi e approfondimenti realizzati in linguaggio C nell'ambito del percorso universitario di Ingegneria delle Tecnologie per l'Impresa Digitale presso l'Università degli Studi di Brescia.
 
@@ -7,11 +9,11 @@ La repository documenta il percorso di apprendimento e applicazione dei principa
 
 ### Informazioni sul corso
 
-•	Università: Università degli Studi di Brescia (UniBS)
-•	Corso di laurea: Ingegneria delle Tecnologie per l'Impresa Digitale
-•	Insegnamento: Elementi di Informatica e Programmazione
-•	Anno accademico: 2023/2024 
-•	Periodo: Primo Anno - Primo Semestre
+•      Università: Università degli Studi di Brescia (UniBS)
+•      Corso di laurea: Ingegneria delle Tecnologie per l'Impresa Digitale
+•      Insegnamento: Elementi di Informatica e Programmazione
+•      Anno accademico: 2023/2024 
+•      Periodo: Primo Anno - Primo Semestre
 
 ### Descrizione
 
@@ -28,8 +30,8 @@ Linguaggio C            Sviluppo dei programmi
 Standard ISO C11        Standard del linugaggio usato per compilare
 GCC                     Compilatore C
 MSYS2 UCRT64            Ambiente per installazione e uso di GCC
-Visual Studio Code	    Ambiente di sviluppo e modifica dei sorgenti
-Windows	                Sistema operativo utilizzato
+Visual Studio Code       Ambiente di sviluppo e modifica dei sorgenti
+Windows                       Sistema operativo utilizzato
 
 ### Ambiente di sviluppo e compilazione
 
@@ -43,11 +45,11 @@ Per compilare i programmi è stato utilizzato GCC (GNU Compiler Collection), ins
 
 #### Procedura di installazione
 
-1.	Download e installazione di MSYS2.
+1.     Download e installazione di MSYS2.
 
-2.	Apertura del terminale MSYS2 UCRT64.
+2.     Apertura del terminale MSYS2 UCRT64.
 
-3.	Installazione del compilatore GCC mediante il gestore di pacchetti pacman, utilizzando il comando:
+3.     Installazione del compilatore GCC mediante il gestore di pacchetti pacman, utilizzando il comando:
        pacman -S --needed mingw-w64-ucrt-x86_64-gcc
 Il comando installa il compilatore GCC e le dipendenze necessarie per l'ambiente UCRT64.
 
@@ -65,12 +67,12 @@ nome="ES.01_AnalisiInput"
 gcc -Wall -Wextra -std=c11 "$nome.c" -o "$nome.exe"
 
 #### Dove
-•	gcc richiama il compilatore.
-•	-Wall abilita la segnalazione delle principali categorie di warning.
-•	-Wextra abilita ulteriori avvisi.
-•	-std=c11 specifica l'utilizzo dello standard C11.
-•	"$nome.c" identifica il file sorgente da compilare.
-•	-o "$nome.exe" specifica il nome del file eseguibile da generare.
+•      gcc richiama il compilatore.
+•      -Wall abilita la segnalazione delle principali categorie di warning.
+•      -Wextra abilita ulteriori avvisi.
+•      -std=c11 specifica l'utilizzo dello standard C11.
+•      "$nome.c" identifica il file sorgente da compilare.
+•      -o "$nome.exe" specifica il nome del file eseguibile da generare.
 
 #### Compilazione tramite terminale PowerShell di Visual Studio Code
 
@@ -98,11 +100,11 @@ La compilazione e l'esecuzione sono quindi due operazioni distinte: il file .c v
 
 La raccolta è organizzata in cartelle indipendenti, una per ciascun esercizio.
 Ogni cartella contiene:
-•	Il codice sorgente in linguaggio C (file.c).
-•	Il programma eseguibile per Windows file(.exe).
-•	Un README dedicato con la descrizione dell'esercizio.
+•      Il codice sorgente in linguaggio C (file.c).
+•      Il programma eseguibile per Windows file(.exe).
+•      Un README dedicato con la descrizione dell'esercizio.
 
-Esercizio	                                        Categoria
+Esercizio                                             Categoria
 ES.01_AnalisiInput                                       Esercitazione
 ES.02_TrovaMassimo                                       Esercitazione
 ES.03_ParteInteraFrazionaria                             Esercitazione
@@ -370,3 +372,5 @@ The programs were compiled with GCC in the MSYS2 UCRT64 environment, using the I
 The `.exe` files are intended for Windows and are provided alongside their corresponding source files so that the programs can be reviewed and run without recompilation.
 
 The `.c` source code is the primary reference for studying, reviewing and recompiling the programs.
+
+
