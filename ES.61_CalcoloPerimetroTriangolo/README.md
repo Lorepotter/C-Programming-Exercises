@@ -1,36 +1,36 @@
-ES.61_CalcoloPerimetroTriangolo
-**Versione italiana**
+# ES.61_CalcoloPerimetroTriangolo
+## Versione italiana
 
-Descrizione:
+### Descrizione
 
 Calcola il perimetro di un triangolo a partire dalle coordinate dei suoi tre vertici.
 
-Funzionamento del programma:
+### Funzionamento del programma
 
 Acquisisce le coordinate dei tre punti. Una funzione calcola la distanza euclidea tra due vertici consecutivi; il programma somma le tre lunghezze per ottenere il perimetro.
 
-Inputs richiesti all'utente:
+### Inputs richiesti all'utente
 
 Le coordinate X e Y dei tre vertici del triangolo.
 
-Outputs prodotti dal programma:
+### Outputs prodotti dal programma
 
 Le coordinate dei vertici, la lunghezza dei tre lati e il perimetro complessivo.
 
-Concetti di programmazione applicati:
+### Concetti di programmazione applicati
 
 Strutture `struct`, array di strutture, funzioni, distanza euclidea, `sqrtf`, operazioni con numeri reali e ciclo `for`.
 
-File presenti nella cartella:
+### File presenti nella cartella
 
 - ES.61_CalcoloPerimetroTriangolo.c: codice sorgente in linguaggio C.
 - ES.61_CalcoloPerimetroTriangolo.exe: programma eseguibile per Windows.
 
-Compilazione:
+### Compilazione
 
 **Da terminale PowerShell di Visual Studio Code:**
 
-Comando con il nome del file:
+#### Comando con il nome del file
 
 ```
 gcc -Wall -Wextra -std=c11 ES.61_CalcoloPerimetroTriangolo.c -o ES.61_CalcoloPerimetroTriangolo.exe
@@ -38,7 +38,7 @@ gcc -Wall -Wextra -std=c11 ES.61_CalcoloPerimetroTriangolo.c -o ES.61_CalcoloPer
 
 **Da terminale MSYS2 UCRT64:**
 
-Comando con variabile:
+#### Comando con variabile
 
 ```
 nome="ES.61_CalcoloPerimetroTriangolo"
@@ -46,11 +46,11 @@ gcc -Wall -Wextra -std=c11 "$nome.c" -o "$nome.exe"
 ```
 
 
-Esecuzione:
+### Esecuzione
 
 **Da terminale PowerShell di Visual Studio Code:**
 
-Comando con il nome del file:
+#### Comando con il nome del file
 
 ```
 ./ES.61_CalcoloPerimetroTriangolo.exe
@@ -58,20 +58,20 @@ Comando con il nome del file:
 
 **Da terminale MSYS2 UCRT64:**
 
-Comando con variabile:
+#### Comando con variabile
 
 ```
 ./"$nome.exe"
 ```
 
-Ambiente di sviluppo:
+### Ambiente di sviluppo
 
 - Visual Studio Code
 - GCC tramite MSYS2 UCRT64
 - Standard C11
 - Windows
 
-Categoria:
+### Categoria
 
 Esercitazione
 
@@ -79,38 +79,38 @@ Esercitazione
 
 ## English version
 
-# ES.61_CalcoloPerimetroTriangolo
+### ES.61_CalcoloPerimetroTriangolo
 
-**Description:**
+### Description
 
 Calculates the perimeter of a triangle from the coordinates of its three vertices.
 
-**Program operation:**
+### Program operation
 
 Reads the coordinates of the three points. A function calculates the Euclidean distance between consecutive vertices; the program adds the three side lengths to obtain the perimeter.
 
-**User input:**
+### User input
 
 The X and Y coordinates of the triangle's three vertices.
 
-**Program output:**
+### Program output
 
 The vertex coordinates, the lengths of the three sides and the total perimeter.
 
-**Programming concepts applied:**
+### Programming concepts applied
 
 `struct` structures, arrays of structures, functions, Euclidean distance, `sqrtf`, real-number operations and `for` loop.
 
-**Files in this folder:**
+### Files in this folder
 
 - ES.61_CalcoloPerimetroTriangolo.c: C source code.
 - ES.61_CalcoloPerimetroTriangolo.exe: Windows executable.
 
-**Compilation:**
+### Compilation
 
 **From the Visual Studio Code PowerShell terminal:**
 
-Compile using the file name:
+#### Compile using the file name
 
 ```
 gcc -Wall -Wextra -std=c11 ES.61_CalcoloPerimetroTriangolo.c -o ES.61_CalcoloPerimetroTriangolo.exe
@@ -118,14 +118,14 @@ gcc -Wall -Wextra -std=c11 ES.61_CalcoloPerimetroTriangolo.c -o ES.61_CalcoloPer
 
 **From the MSYS2 UCRT64 terminal:**
 
-Compile using a variable:
+#### Compile using a variable
 
 ```
 name="ES.61_CalcoloPerimetroTriangolo"
 gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
 ```
 
-**Execution:**
+### Execution
 
 **From the Visual Studio Code PowerShell terminal:**
 
@@ -139,13 +139,13 @@ gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
 ./"$name.exe"
 ```
 
-**Development environment:**
+### Development environment
 
 - Visual Studio Code
 - GCC through MSYS2 UCRT64
 - C11 standard
 - Windows
 
-**Category:**
+### Category
 
 Exercise

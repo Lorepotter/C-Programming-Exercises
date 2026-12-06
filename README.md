@@ -1,11 +1,11 @@
-Elementi di Informatica e Programmazione – Linguaggio C
-**Versione italiana**
+# Elementi di Informatica e Programmazione – Linguaggio C
+## Versione italiana
 
 Raccolta di esercizi e approfondimenti realizzati in linguaggio C nell'ambito del percorso universitario di Ingegneria delle Tecnologie per l'Impresa Digitale presso l'Università degli Studi di Brescia.
 
 La repository documenta il percorso di apprendimento e applicazione dei principali concetti della programmazione procedurale, attraverso esercitazioni, attività di programmazione e approfondimenti di complessità crescente.
 
-Informazioni sul corso:
+### Informazioni sul corso
 
 •	Università: Università degli Studi di Brescia (UniBS)
 •	Corso di laurea: Ingegneria delle Tecnologie per l'Impresa Digitale
@@ -13,7 +13,7 @@ Informazioni sul corso:
 •	Anno accademico: 2023/2024 
 •	Periodo: Primo Anno - Primo Semestre
 
-Descrizione:
+### Descrizione
 
 La repository raccoglie 70 programmi realizzati in linguaggio C durante il percorso di apprendimento universitario e successivamente ampliati con ulteriori attività di approfondimento.
 
@@ -21,7 +21,7 @@ Gli esercizi affrontano problemi di difficoltà progressiva e permettono di appl
 
 La raccolta comprende esercitazioni svolte durante il corso, esercizi di programmazione e approfondimenti personali sviluppati per consolidare e ampliare le competenze acquisite.
 
-Tecnologie e strumenti utilizzati:
+### Tecnologie e strumenti utilizzati
 
 Tecnologia/Strumento    Utilizzo
 Linguaggio C            Sviluppo dei programmi
@@ -31,7 +31,7 @@ MSYS2 UCRT64            Ambiente per installazione e uso di GCC
 Visual Studio Code	    Ambiente di sviluppo e modifica dei sorgenti
 Windows	                Sistema operativo utilizzato
 
-Ambiente di sviluppo e compilazione:
+### Ambiente di sviluppo e compilazione
 
 1. Sviluppo dei programmi:
 
@@ -41,7 +41,7 @@ I programmi sono stati scritti e sviluppati utilizzando Visual Studio Code, ambi
 
 Per compilare i programmi è stato utilizzato GCC (GNU Compiler Collection), installato attraverso l'ambiente MSYS2 UCRT64.
 
-Procedura di installazione:
+#### Procedura di installazione
 
 1.	Download e installazione di MSYS2.
 
@@ -55,7 +55,7 @@ Il comando installa il compilatore GCC e le dipendenze necessarie per l'ambiente
 
 La compilazione dei sorgenti può essere effettuata utilizzando due modalità: il terminale MSYS2 UCRT64 oppure il terminale PowerShell integrato in Visual Studio Code.
 
-Compilazione tramite terminale MSYS2 UCRT64:
+#### Compilazione tramite terminale MSYS2 UCRT64
 
 Per accedere alla cartella di lavoro da MSYS2 è necessario utilizzare il comando:
 cd "/c/PERCORSO/DELLA/CARTELLA/Programmazione in C"
@@ -64,7 +64,7 @@ Per compilare un singolo programma, eseguire i seguenti comandi:
 nome="ES.01_AnalisiInput"
 gcc -Wall -Wextra -std=c11 "$nome.c" -o "$nome.exe"
 
-Dove:
+#### Dove
 •	gcc richiama il compilatore.
 •	-Wall abilita la segnalazione delle principali categorie di warning.
 •	-Wextra abilita ulteriori avvisi.
@@ -72,7 +72,7 @@ Dove:
 •	"$nome.c" identifica il file sorgente da compilare.
 •	-o "$nome.exe" specifica il nome del file eseguibile da generare.
 
-Compilazione tramite terminale PowerShell di Visual Studio Code:
+#### Compilazione tramite terminale PowerShell di Visual Studio Code
 
 In alternativa, è possibile compilare un programma direttamente dal terminale PowerShell integrato in Visual Studio Code, utilizzando il percorso completo dell'eseguibile GCC installato tramite MSYS2.
 
@@ -94,7 +94,7 @@ In alternativa, gli eseguibili possono essere avviati dal terminale integrato di
 
 La compilazione e l'esecuzione sono quindi due operazioni distinte: il file .c viene compilato mediante GCC, mentre il file .exe generato può essere successivamente eseguito dal terminale.
 
-Elenco degli esercizi
+### Elenco degli esercizi
 
 La raccolta è organizzata in cartelle indipendenti, una per ciascun esercizio.
 Ogni cartella contiene:
@@ -175,7 +175,7 @@ ES.68_ConfrontoOreIntervallo            Esercizio di programmazione
 ES.69_GestioneTemperatureGiornaliere    Approfondimento personale
 ES.70_GestioneCatenaCinema              Approfondimento personale
 
-Note sulla compilazione:
+### Note sulla compilazione
 
 I programmi sono stati compilati utilizzando GCC nell'ambiente MSYS2 UCRT64, specificando lo standard ISO C11 e abilitando le opzioni di segnalazione dei warning.
 
@@ -185,15 +185,15 @@ Il codice sorgente .c rappresenta il riferimento principale per lo studio, la co
 
 ---
 
-# English version
+## English version
 
-# Elements of Computer Science and Programming – C Language
+### Elements of Computer Science and Programming – C Language
 
 A collection of exercises and further studies written in the C programming language as part of the university degree programme in Digital Business Technologies Engineering at the University of Brescia.
 
 The repository documents the learning process and the application of the main concepts of procedural programming through exercises, programming activities and further studies of increasing complexity.
 
-## Course information
+### Course information
 
 - **University:** University of Brescia (UniBS)
 - **Degree programme:** Digital Business Technologies Engineering
@@ -201,13 +201,13 @@ The repository documents the learning process and the application of the main co
 - **Academic year:** 2023/2024
 - **Period:** First year – First semester
 
-## Overview
+### Overview
 
 The repository contains 70 C programs developed during the university learning process and subsequently expanded with additional activities. The exercises cover problems of increasing difficulty and apply the main constructs of the C language, from basic operations to data structures, string handling, pointers and more complex problems.
 
 The collection includes course exercises, programming exercises and personal further studies developed to consolidate and extend the skills acquired.
 
-## Technologies and tools
+### Technologies and tools
 
 | Technology / tool | Use |
 |---|---|
@@ -218,17 +218,17 @@ The collection includes course exercises, programming exercises and personal fur
 | Visual Studio Code | Development environment and source-code editor |
 | Windows | Operating system |
 
-## Development environment and compilation
+### Development environment and compilation
 
-### 1. Program development
+#### 1. Program development
 
 The programs were written and developed using Visual Studio Code, which was used to create, edit and manage `.c` source files.
 
-### 2. Installing the GCC compiler
+#### 2. Installing the GCC compiler
 
 GCC (GNU Compiler Collection) was used to compile the programs and was installed through the MSYS2 UCRT64 environment.
 
-Installation steps:
+#### Installation steps
 
 1. Download and install MSYS2.
 2. Open the MSYS2 UCRT64 terminal.
@@ -238,7 +238,7 @@ Installation steps:
 pacman -S --needed mingw-w64-ucrt-x86_64-gcc
 ```
 
-### 3. Compiling the programs
+#### 3. Compiling the programs
 
 The source files can be compiled in either the MSYS2 UCRT64 terminal or the PowerShell terminal integrated into Visual Studio Code.
 
@@ -270,7 +270,7 @@ $name = "ES.01_AnalisiInput"
 
 The `$name` variable identifies the source file without its extension. The `&` operator allows PowerShell to launch GCC using the compiler's full path. Compilation creates the corresponding `.exe` file.
 
-### 4. Running the programs
+#### 4. Running the programs
 
 In MSYS2 UCRT64, run the executable with:
 
@@ -286,7 +286,7 @@ In the Visual Studio Code PowerShell terminal, run the executable from its folde
 
 Compilation and execution are separate operations: GCC compiles the `.c` source file, while the generated `.exe` file is subsequently run from the terminal.
 
-## Exercise list
+### Exercise list
 
 The collection is organized into separate folders, one for each exercise. Each folder contains the C source file, the Windows executable and a dedicated README describing the exercise.
 
@@ -363,7 +363,7 @@ The collection is organized into separate folders, one for each exercise. Each f
 | `ES.69_GestioneTemperatureGiornaliere` | Personal further study |
 | `ES.70_GestioneCatenaCinema` | Personal further study |
 
-## Compilation notes
+### Compilation notes
 
 The programs were compiled with GCC in the MSYS2 UCRT64 environment, using the ISO C11 standard and enabling compiler warnings.
 

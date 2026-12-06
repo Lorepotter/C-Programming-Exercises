@@ -1,36 +1,36 @@
-ES.24_StampaSequenzaInversa
-**Versione italiana**
+# ES.24_StampaSequenzaInversa
+## Versione italiana
 
-Descrizione:
+### Descrizione
 
 Memorizza una sequenza di numeri interi e la visualizza in ordine inverso.
 
-Funzionamento del programma:
+### Funzionamento del programma
 
 Acquisisce i valori in un vettore fino all'inserimento di zero o al raggiungimento della capacità massima. Stampa poi gli elementi memorizzati partendo dall'ultimo inserito.
 
-Inputs richiesti all'utente:
+### Inputs richiesti all'utente
 
 Una sequenza di numeri interi; zero termina l'inserimento. Il vettore può contenere al massimo 50 valori.
 
-Outputs prodotti dal programma:
+### Outputs prodotti dal programma
 
 La sequenza dei numeri inseriti in ordine inverso e un avviso se viene raggiunta la capacità massima.
 
-Concetti di programmazione applicati:
+### Concetti di programmazione applicati
 
 Vettori, indicizzazione, cicli `while` e `for`, contatore e valore sentinella.
 
-File presenti nella cartella:
+### File presenti nella cartella
 
 - ES.24_StampaSequenzaInversa.c: codice sorgente in linguaggio C.
 - ES.24_StampaSequenzaInversa.exe: programma eseguibile per Windows.
 
-Compilazione:
+### Compilazione
 
 **Da terminale PowerShell di Visual Studio Code:**
 
-Comando con il nome del file:
+#### Comando con il nome del file
 
 ```
 gcc -Wall -Wextra -std=c11 ES.24_StampaSequenzaInversa.c -o ES.24_StampaSequenzaInversa.exe
@@ -38,7 +38,7 @@ gcc -Wall -Wextra -std=c11 ES.24_StampaSequenzaInversa.c -o ES.24_StampaSequenza
 
 **Da terminale MSYS2 UCRT64:**
 
-Comando con variabile:
+#### Comando con variabile
 
 ```
 nome="ES.24_StampaSequenzaInversa"
@@ -46,11 +46,11 @@ gcc -Wall -Wextra -std=c11 "$nome.c" -o "$nome.exe"
 ```
 
 
-Esecuzione:
+### Esecuzione
 
 **Da terminale PowerShell di Visual Studio Code:**
 
-Comando con il nome del file:
+#### Comando con il nome del file
 
 ```
 ./ES.24_StampaSequenzaInversa.exe
@@ -58,20 +58,20 @@ Comando con il nome del file:
 
 **Da terminale MSYS2 UCRT64:**
 
-Comando con variabile:
+#### Comando con variabile
 
 ```
 ./"$nome.exe"
 ```
 
-Ambiente di sviluppo:
+### Ambiente di sviluppo
 
 - Visual Studio Code
 - GCC tramite MSYS2 UCRT64
 - Standard C11
 - Windows
 
-Categoria:
+### Categoria
 
 Esercitazione
 
@@ -79,38 +79,38 @@ Esercitazione
 
 ## English version
 
-# ES.24_StampaSequenzaInversa
+### ES.24_StampaSequenzaInversa
 
-**Description:**
+### Description
 
 Stores a sequence of integers and displays it in reverse order.
 
-**Program operation:**
+### Program operation
 
 Stores values in an array until zero is entered or the maximum capacity is reached. It then prints the stored elements starting with the last one.
 
-**User input:**
+### User input
 
 A sequence of integers; zero ends input. The array can hold up to 50 values.
 
-**Program output:**
+### Program output
 
 The entered sequence in reverse order and a warning if the maximum capacity is reached.
 
-**Programming concepts applied:**
+### Programming concepts applied
 
 Arrays, indexing, `while` and `for` loops, counter and sentinel value.
 
-**Files in this folder:**
+### Files in this folder
 
 - ES.24_StampaSequenzaInversa.c: C source code.
 - ES.24_StampaSequenzaInversa.exe: Windows executable.
 
-**Compilation:**
+### Compilation
 
 **From the Visual Studio Code PowerShell terminal:**
 
-Compile using the file name:
+#### Compile using the file name
 
 ```
 gcc -Wall -Wextra -std=c11 ES.24_StampaSequenzaInversa.c -o ES.24_StampaSequenzaInversa.exe
@@ -118,14 +118,14 @@ gcc -Wall -Wextra -std=c11 ES.24_StampaSequenzaInversa.c -o ES.24_StampaSequenza
 
 **From the MSYS2 UCRT64 terminal:**
 
-Compile using a variable:
+#### Compile using a variable
 
 ```
 name="ES.24_StampaSequenzaInversa"
 gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
 ```
 
-**Execution:**
+### Execution
 
 **From the Visual Studio Code PowerShell terminal:**
 
@@ -139,13 +139,13 @@ gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
 ./"$name.exe"
 ```
 
-**Development environment:**
+### Development environment
 
 - Visual Studio Code
 - GCC through MSYS2 UCRT64
 - C11 standard
 - Windows
 
-**Category:**
+### Category
 
 Exercise

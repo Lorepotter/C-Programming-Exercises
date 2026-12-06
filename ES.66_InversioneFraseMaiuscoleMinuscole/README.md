@@ -1,36 +1,36 @@
-ES.66_InversioneFraseMaiuscoleMinuscole
-**Versione italiana**
+# ES.66_InversioneFraseMaiuscoleMinuscole
+## Versione italiana
 
-Descrizione:
+### Descrizione
 
 Inverte le lettere maiuscole e minuscole presenti in una frase.
 
-Funzionamento del programma:
+### Funzionamento del programma
 
 Acquisisce una frase, ne calcola la lunghezza e richiama una funzione per ogni carattere. La funzione converte le lettere minuscole in maiuscole e viceversa, lasciando invariati spazi e altri simboli.
 
-Inputs richiesti all'utente:
+### Inputs richiesti all'utente
 
 Una frase di testo.
 
-Outputs prodotti dal programma:
+### Outputs prodotti dal programma
 
 La frase risultante con maiuscole e minuscole invertite.
 
-Concetti di programmazione applicati:
+### Concetti di programmazione applicati
 
 Stringhe, array di caratteri, funzione personalizzata, `strlen`, ciclo `for`, condizioni e manipolazione dei caratteri.
 
-File presenti nella cartella:
+### File presenti nella cartella
 
 - ES.66_InversioneFraseMaiuscoleMinuscole.c: codice sorgente in linguaggio C.
 - ES.66_InversioneFraseMaiuscoleMinuscole.exe: programma eseguibile per Windows.
 
-Compilazione:
+### Compilazione
 
 **Da terminale PowerShell di Visual Studio Code:**
 
-Comando con il nome del file:
+#### Comando con il nome del file
 
 ```
 gcc -Wall -Wextra -std=c11 ES.66_InversioneFraseMaiuscoleMinuscole.c -o ES.66_InversioneFraseMaiuscoleMinuscole.exe
@@ -38,7 +38,7 @@ gcc -Wall -Wextra -std=c11 ES.66_InversioneFraseMaiuscoleMinuscole.c -o ES.66_In
 
 **Da terminale MSYS2 UCRT64:**
 
-Comando con variabile:
+#### Comando con variabile
 
 ```
 nome="ES.66_InversioneFraseMaiuscoleMinuscole"
@@ -46,11 +46,11 @@ gcc -Wall -Wextra -std=c11 "$nome.c" -o "$nome.exe"
 ```
 
 
-Esecuzione:
+### Esecuzione
 
 **Da terminale PowerShell di Visual Studio Code:**
 
-Comando con il nome del file:
+#### Comando con il nome del file
 
 ```
 ./ES.66_InversioneFraseMaiuscoleMinuscole.exe
@@ -58,20 +58,20 @@ Comando con il nome del file:
 
 **Da terminale MSYS2 UCRT64:**
 
-Comando con variabile:
+#### Comando con variabile
 
 ```
 ./"$nome.exe"
 ```
 
-Ambiente di sviluppo:
+### Ambiente di sviluppo
 
 - Visual Studio Code
 - GCC tramite MSYS2 UCRT64
 - Standard C11
 - Windows
 
-Categoria:
+### Categoria
 
 Esercizio di programmazione
 
@@ -79,38 +79,38 @@ Esercizio di programmazione
 
 ## English version
 
-# ES.66_InversioneFraseMaiuscoleMinuscole
+### ES.66_InversioneFraseMaiuscoleMinuscole
 
-**Description:**
+### Description
 
 Swaps uppercase and lowercase letters in a sentence.
 
-**Program operation:**
+### Program operation
 
 Reads a sentence, calculates its length and calls a function for each character. The function converts lowercase letters to uppercase and vice versa, leaving spaces and other symbols unchanged.
 
-**User input:**
+### User input
 
 A text sentence.
 
-**Program output:**
+### Program output
 
 The resulting sentence with uppercase and lowercase letters swapped.
 
-**Programming concepts applied:**
+### Programming concepts applied
 
 Strings, character arrays, custom function, `strlen`, `for` loop, conditions and character manipulation.
 
-**Files in this folder:**
+### Files in this folder
 
 - ES.66_InversioneFraseMaiuscoleMinuscole.c: C source code.
 - ES.66_InversioneFraseMaiuscoleMinuscole.exe: Windows executable.
 
-**Compilation:**
+### Compilation
 
 **From the Visual Studio Code PowerShell terminal:**
 
-Compile using the file name:
+#### Compile using the file name
 
 ```
 gcc -Wall -Wextra -std=c11 ES.66_InversioneFraseMaiuscoleMinuscole.c -o ES.66_InversioneFraseMaiuscoleMinuscole.exe
@@ -118,14 +118,14 @@ gcc -Wall -Wextra -std=c11 ES.66_InversioneFraseMaiuscoleMinuscole.c -o ES.66_In
 
 **From the MSYS2 UCRT64 terminal:**
 
-Compile using a variable:
+#### Compile using a variable
 
 ```
 name="ES.66_InversioneFraseMaiuscoleMinuscole"
 gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
 ```
 
-**Execution:**
+### Execution
 
 **From the Visual Studio Code PowerShell terminal:**
 
@@ -139,13 +139,13 @@ gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
 ./"$name.exe"
 ```
 
-**Development environment:**
+### Development environment
 
 - Visual Studio Code
 - GCC through MSYS2 UCRT64
 - C11 standard
 - Windows
 
-**Category:**
+### Category
 
 Programming exercise

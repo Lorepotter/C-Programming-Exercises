@@ -1,36 +1,36 @@
-ES.27_FrequenzaCifreNumero
-**Versione italiana**
+# ES.27_FrequenzaCifreNumero
+## Versione italiana
 
-Descrizione:
+### Descrizione
 
 Calcola quante volte compare ciascuna cifra decimale in un numero intero non negativo.
 
-Funzionamento del programma:
+### Funzionamento del programma
 
 Estrae una cifra alla volta con il resto della divisione per 10 e la rimuove con la divisione intera. Incrementa la posizione corrispondente in un vettore di dieci contatori.
 
-Inputs richiesti all'utente:
+### Inputs richiesti all'utente
 
 Un numero intero non negativo.
 
-Outputs prodotti dal programma:
+### Outputs prodotti dal programma
 
 La frequenza di ciascuna cifra da 0 a 9.
 
-Concetti di programmazione applicati:
+### Concetti di programmazione applicati
 
 Vettori, indicizzazione, ciclo `do-while`, divisione intera, modulo e contatori.
 
-File presenti nella cartella:
+### File presenti nella cartella
 
 - ES.27_FrequenzaCifreNumero.c: codice sorgente in linguaggio C.
 - ES.27_FrequenzaCifreNumero.exe: programma eseguibile per Windows.
 
-Compilazione:
+### Compilazione
 
 **Da terminale PowerShell di Visual Studio Code:**
 
-Comando con il nome del file:
+#### Comando con il nome del file
 
 ```
 gcc -Wall -Wextra -std=c11 ES.27_FrequenzaCifreNumero.c -o ES.27_FrequenzaCifreNumero.exe
@@ -38,7 +38,7 @@ gcc -Wall -Wextra -std=c11 ES.27_FrequenzaCifreNumero.c -o ES.27_FrequenzaCifreN
 
 **Da terminale MSYS2 UCRT64:**
 
-Comando con variabile:
+#### Comando con variabile
 
 ```
 nome="ES.27_FrequenzaCifreNumero"
@@ -46,11 +46,11 @@ gcc -Wall -Wextra -std=c11 "$nome.c" -o "$nome.exe"
 ```
 
 
-Esecuzione:
+### Esecuzione
 
 **Da terminale PowerShell di Visual Studio Code:**
 
-Comando con il nome del file:
+#### Comando con il nome del file
 
 ```
 ./ES.27_FrequenzaCifreNumero.exe
@@ -58,20 +58,20 @@ Comando con il nome del file:
 
 **Da terminale MSYS2 UCRT64:**
 
-Comando con variabile:
+#### Comando con variabile
 
 ```
 ./"$nome.exe"
 ```
 
-Ambiente di sviluppo:
+### Ambiente di sviluppo
 
 - Visual Studio Code
 - GCC tramite MSYS2 UCRT64
 - Standard C11
 - Windows
 
-Categoria:
+### Categoria
 
 Esercitazione
 
@@ -79,38 +79,38 @@ Esercitazione
 
 ## English version
 
-# ES.27_FrequenzaCifreNumero
+### ES.27_FrequenzaCifreNumero
 
-**Description:**
+### Description
 
 Counts how often each decimal digit occurs in a non-negative integer.
 
-**Program operation:**
+### Program operation
 
 Extracts one digit at a time using remainder division by 10 and removes it using integer division. It increments the corresponding position in an array of ten counters.
 
-**User input:**
+### User input
 
 One non-negative integer.
 
-**Program output:**
+### Program output
 
 The frequency of each digit from 0 to 9.
 
-**Programming concepts applied:**
+### Programming concepts applied
 
 Arrays, indexing, `do-while` loop, integer division, modulo and counters.
 
-**Files in this folder:**
+### Files in this folder
 
 - ES.27_FrequenzaCifreNumero.c: C source code.
 - ES.27_FrequenzaCifreNumero.exe: Windows executable.
 
-**Compilation:**
+### Compilation
 
 **From the Visual Studio Code PowerShell terminal:**
 
-Compile using the file name:
+#### Compile using the file name
 
 ```
 gcc -Wall -Wextra -std=c11 ES.27_FrequenzaCifreNumero.c -o ES.27_FrequenzaCifreNumero.exe
@@ -118,14 +118,14 @@ gcc -Wall -Wextra -std=c11 ES.27_FrequenzaCifreNumero.c -o ES.27_FrequenzaCifreN
 
 **From the MSYS2 UCRT64 terminal:**
 
-Compile using a variable:
+#### Compile using a variable
 
 ```
 name="ES.27_FrequenzaCifreNumero"
 gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
 ```
 
-**Execution:**
+### Execution
 
 **From the Visual Studio Code PowerShell terminal:**
 
@@ -139,13 +139,13 @@ gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
 ./"$name.exe"
 ```
 
-**Development environment:**
+### Development environment
 
 - Visual Studio Code
 - GCC through MSYS2 UCRT64
 - C11 standard
 - Windows
 
-**Category:**
+### Category
 
 Exercise

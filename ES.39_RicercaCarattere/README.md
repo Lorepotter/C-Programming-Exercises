@@ -1,36 +1,36 @@
-ES.39_RicercaCarattere
-**Versione italiana**
+# ES.39_RicercaCarattere
+## Versione italiana
 
-Descrizione:
+### Descrizione
 
 Ricerca tutte le occorrenze di un carattere all'interno di una parola.
 
-Funzionamento del programma:
+### Funzionamento del programma
 
 Acquisisce una parola e il carattere da cercare. Scorre la stringa fino al terminatore, stampa la posizione di ogni corrispondenza e incrementa il conteggio.
 
-Inputs richiesti all'utente:
+### Inputs richiesti all'utente
 
 Una parola di massimo 49 caratteri e il carattere da ricercare.
 
-Outputs prodotti dal programma:
+### Outputs prodotti dal programma
 
 Le posizioni in cui compare il carattere, il numero totale di occorrenze oppure un messaggio se non è presente.
 
-Concetti di programmazione applicati:
+### Concetti di programmazione applicati
 
 Stringhe, array di caratteri, terminatore `\0`, ciclo `for`, confronti e contatori.
 
-File presenti nella cartella:
+### File presenti nella cartella
 
 - ES.39_RicercaCarattere.c: codice sorgente in linguaggio C.
 - ES.39_RicercaCarattere.exe: programma eseguibile per Windows.
 
-Compilazione:
+### Compilazione
 
 **Da terminale PowerShell di Visual Studio Code:**
 
-Comando con il nome del file:
+#### Comando con il nome del file
 
 ```
 gcc -Wall -Wextra -std=c11 ES.39_RicercaCarattere.c -o ES.39_RicercaCarattere.exe
@@ -38,7 +38,7 @@ gcc -Wall -Wextra -std=c11 ES.39_RicercaCarattere.c -o ES.39_RicercaCarattere.ex
 
 **Da terminale MSYS2 UCRT64:**
 
-Comando con variabile:
+#### Comando con variabile
 
 ```
 nome="ES.39_RicercaCarattere"
@@ -46,11 +46,11 @@ gcc -Wall -Wextra -std=c11 "$nome.c" -o "$nome.exe"
 ```
 
 
-Esecuzione:
+### Esecuzione
 
 **Da terminale PowerShell di Visual Studio Code:**
 
-Comando con il nome del file:
+#### Comando con il nome del file
 
 ```
 ./ES.39_RicercaCarattere.exe
@@ -58,20 +58,20 @@ Comando con il nome del file:
 
 **Da terminale MSYS2 UCRT64:**
 
-Comando con variabile:
+#### Comando con variabile
 
 ```
 ./"$nome.exe"
 ```
 
-Ambiente di sviluppo:
+### Ambiente di sviluppo
 
 - Visual Studio Code
 - GCC tramite MSYS2 UCRT64
 - Standard C11
 - Windows
 
-Categoria:
+### Categoria
 
 Esercitazione
 
@@ -79,38 +79,38 @@ Esercitazione
 
 ## English version
 
-# ES.39_RicercaCarattere
+### ES.39_RicercaCarattere
 
-**Description:**
+### Description
 
 Finds all occurrences of a character in a word.
 
-**Program operation:**
+### Program operation
 
 Reads a word and the character to search for. It scans the string up to the terminator, prints the position of each match and increments the count.
 
-**User input:**
+### User input
 
 A word of up to 49 characters and the character to search for.
 
-**Program output:**
+### Program output
 
 The positions where the character occurs, the total number of occurrences or a message if it is absent.
 
-**Programming concepts applied:**
+### Programming concepts applied
 
 Strings, character arrays, `\0` terminator, `for` loop, comparisons and counters.
 
-**Files in this folder:**
+### Files in this folder
 
 - ES.39_RicercaCarattere.c: C source code.
 - ES.39_RicercaCarattere.exe: Windows executable.
 
-**Compilation:**
+### Compilation
 
 **From the Visual Studio Code PowerShell terminal:**
 
-Compile using the file name:
+#### Compile using the file name
 
 ```
 gcc -Wall -Wextra -std=c11 ES.39_RicercaCarattere.c -o ES.39_RicercaCarattere.exe
@@ -118,14 +118,14 @@ gcc -Wall -Wextra -std=c11 ES.39_RicercaCarattere.c -o ES.39_RicercaCarattere.ex
 
 **From the MSYS2 UCRT64 terminal:**
 
-Compile using a variable:
+#### Compile using a variable
 
 ```
 name="ES.39_RicercaCarattere"
 gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
 ```
 
-**Execution:**
+### Execution
 
 **From the Visual Studio Code PowerShell terminal:**
 
@@ -139,13 +139,13 @@ gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
 ./"$name.exe"
 ```
 
-**Development environment:**
+### Development environment
 
 - Visual Studio Code
 - GCC through MSYS2 UCRT64
 - C11 standard
 - Windows
 
-**Category:**
+### Category
 
 Exercise

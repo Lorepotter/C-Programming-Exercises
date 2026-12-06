@@ -1,36 +1,36 @@
-ES.05_VerificaBisestile
-**Versione italiana**
+# ES.05_VerificaBisestile
+## Versione italiana
 
-Descrizione:
+### Descrizione
 
 Verifica se un anno inserito è bisestile.
 
-Funzionamento del programma:
+### Funzionamento del programma
 
 Applica le regole del calendario gregoriano: l'anno è bisestile se è divisibile per 400 oppure se è divisibile per 4 ma non per 100.
 
-Inputs richiesti all'utente:
+### Inputs richiesti all'utente
 
 Un anno espresso come numero intero.
 
-Outputs prodotti dal programma:
+### Outputs prodotti dal programma
 
 Un messaggio che indica se l'anno è bisestile o non bisestile.
 
-Concetti di programmazione applicati:
+### Concetti di programmazione applicati
 
 Operatore modulo, operatori logici `&&` e `||`, confronti e condizioni.
 
-File presenti nella cartella:
+### File presenti nella cartella
 
 - ES.05_VerificaBisestile.c: codice sorgente in linguaggio C.
 - ES.05_VerificaBisestile.exe: programma eseguibile per Windows.
 
-Compilazione:
+### Compilazione
 
 **Da terminale PowerShell di Visual Studio Code:**
 
-Comando con il nome del file:
+#### Comando con il nome del file
 
 ```
 gcc -Wall -Wextra -std=c11 ES.05_VerificaBisestile.c -o ES.05_VerificaBisestile.exe
@@ -38,7 +38,7 @@ gcc -Wall -Wextra -std=c11 ES.05_VerificaBisestile.c -o ES.05_VerificaBisestile.
 
 **Da terminale MSYS2 UCRT64:**
 
-Comando con variabile:
+#### Comando con variabile
 
 ```
 nome="ES.05_VerificaBisestile"
@@ -46,11 +46,11 @@ gcc -Wall -Wextra -std=c11 "$nome.c" -o "$nome.exe"
 ```
 
 
-Esecuzione:
+### Esecuzione
 
 **Da terminale PowerShell di Visual Studio Code:**
 
-Comando con il nome del file:
+#### Comando con il nome del file
 
 ```
 ./ES.05_VerificaBisestile.exe
@@ -58,20 +58,20 @@ Comando con il nome del file:
 
 **Da terminale MSYS2 UCRT64:**
 
-Comando con variabile:
+#### Comando con variabile
 
 ```
 ./"$nome.exe"
 ```
 
-Ambiente di sviluppo:
+### Ambiente di sviluppo
 
 - Visual Studio Code
 - GCC tramite MSYS2 UCRT64
 - Standard C11
 - Windows
 
-Categoria:
+### Categoria
 
 Esercitazione
 
@@ -79,38 +79,38 @@ Esercitazione
 
 ## English version
 
-# ES.05_VerificaBisestile
+### ES.05_VerificaBisestile
 
-**Description:**
+### Description
 
 Checks whether an entered year is a leap year.
 
-**Program operation:**
+### Program operation
 
 Applies the Gregorian calendar rules: a year is a leap year if it is divisible by 400, or if it is divisible by 4 but not by 100.
 
-**User input:**
+### User input
 
 A year expressed as an integer.
 
-**Program output:**
+### Program output
 
 A message stating whether the year is a leap year.
 
-**Programming concepts applied:**
+### Programming concepts applied
 
 Modulo operator, logical operators `&&` and `||`, comparisons and conditional statements.
 
-**Files in this folder:**
+### Files in this folder
 
 - ES.05_VerificaBisestile.c: C source code.
 - ES.05_VerificaBisestile.exe: Windows executable.
 
-**Compilation:**
+### Compilation
 
 **From the Visual Studio Code PowerShell terminal:**
 
-Compile using the file name:
+#### Compile using the file name
 
 ```
 gcc -Wall -Wextra -std=c11 ES.05_VerificaBisestile.c -o ES.05_VerificaBisestile.exe
@@ -118,14 +118,14 @@ gcc -Wall -Wextra -std=c11 ES.05_VerificaBisestile.c -o ES.05_VerificaBisestile.
 
 **From the MSYS2 UCRT64 terminal:**
 
-Compile using a variable:
+#### Compile using a variable
 
 ```
 name="ES.05_VerificaBisestile"
 gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
 ```
 
-**Execution:**
+### Execution
 
 **From the Visual Studio Code PowerShell terminal:**
 
@@ -139,13 +139,13 @@ gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
 ./"$name.exe"
 ```
 
-**Development environment:**
+### Development environment
 
 - Visual Studio Code
 - GCC through MSYS2 UCRT64
 - C11 standard
 - Windows
 
-**Category:**
+### Category
 
 Exercise

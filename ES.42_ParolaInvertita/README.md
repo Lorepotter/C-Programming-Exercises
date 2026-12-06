@@ -1,36 +1,36 @@
-ES.42_ParolaInvertita
-**Versione italiana**
+# ES.42_ParolaInvertita
+## Versione italiana
 
-Descrizione:
+### Descrizione
 
 Visualizza una parola in ordine inverso rispetto a quello di inserimento.
 
-Funzionamento del programma:
+### Funzionamento del programma
 
 Calcola la lunghezza della parola e copia i caratteri in un secondo array partendo dall'ultima posizione fino alla prima. Aggiunge il terminatore della stringa.
 
-Inputs richiesti all'utente:
+### Inputs richiesti all'utente
 
 Una parola di massimo 19 caratteri.
 
-Outputs prodotti dal programma:
+### Outputs prodotti dal programma
 
 La parola originale e la parola con i caratteri invertiti.
 
-Concetti di programmazione applicati:
+### Concetti di programmazione applicati
 
 Stringhe, array di caratteri, funzione `strlen`, indici, ciclo `for` e terminatore `\0`.
 
-File presenti nella cartella:
+### File presenti nella cartella
 
 - ES.42_ParolaInvertita.c: codice sorgente in linguaggio C.
 - ES.42_ParolaInvertita.exe: programma eseguibile per Windows.
 
-Compilazione:
+### Compilazione
 
 **Da terminale PowerShell di Visual Studio Code:**
 
-Comando con il nome del file:
+#### Comando con il nome del file
 
 ```
 gcc -Wall -Wextra -std=c11 ES.42_ParolaInvertita.c -o ES.42_ParolaInvertita.exe
@@ -38,7 +38,7 @@ gcc -Wall -Wextra -std=c11 ES.42_ParolaInvertita.c -o ES.42_ParolaInvertita.exe
 
 **Da terminale MSYS2 UCRT64:**
 
-Comando con variabile:
+#### Comando con variabile
 
 ```
 nome="ES.42_ParolaInvertita"
@@ -46,11 +46,11 @@ gcc -Wall -Wextra -std=c11 "$nome.c" -o "$nome.exe"
 ```
 
 
-Esecuzione:
+### Esecuzione
 
 **Da terminale PowerShell di Visual Studio Code:**
 
-Comando con il nome del file:
+#### Comando con il nome del file
 
 ```
 ./ES.42_ParolaInvertita.exe
@@ -58,20 +58,20 @@ Comando con il nome del file:
 
 **Da terminale MSYS2 UCRT64:**
 
-Comando con variabile:
+#### Comando con variabile
 
 ```
 ./"$nome.exe"
 ```
 
-Ambiente di sviluppo:
+### Ambiente di sviluppo
 
 - Visual Studio Code
 - GCC tramite MSYS2 UCRT64
 - Standard C11
 - Windows
 
-Categoria:
+### Categoria
 
 Esercitazione
 
@@ -79,38 +79,38 @@ Esercitazione
 
 ## English version
 
-# ES.42_ParolaInvertita
+### ES.42_ParolaInvertita
 
-**Description:**
+### Description
 
 Displays a word in the reverse order of its input.
 
-**Program operation:**
+### Program operation
 
 Calculates the word length and copies its characters into a second array, starting from the last position and moving to the first. It then adds the string terminator.
 
-**User input:**
+### User input
 
 A word of up to 19 characters.
 
-**Program output:**
+### Program output
 
 The original word and the word with its characters reversed.
 
-**Programming concepts applied:**
+### Programming concepts applied
 
 Strings, character arrays, `strlen`, indices, `for` loop and `\0` terminator.
 
-**Files in this folder:**
+### Files in this folder
 
 - ES.42_ParolaInvertita.c: C source code.
 - ES.42_ParolaInvertita.exe: Windows executable.
 
-**Compilation:**
+### Compilation
 
 **From the Visual Studio Code PowerShell terminal:**
 
-Compile using the file name:
+#### Compile using the file name
 
 ```
 gcc -Wall -Wextra -std=c11 ES.42_ParolaInvertita.c -o ES.42_ParolaInvertita.exe
@@ -118,14 +118,14 @@ gcc -Wall -Wextra -std=c11 ES.42_ParolaInvertita.c -o ES.42_ParolaInvertita.exe
 
 **From the MSYS2 UCRT64 terminal:**
 
-Compile using a variable:
+#### Compile using a variable
 
 ```
 name="ES.42_ParolaInvertita"
 gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
 ```
 
-**Execution:**
+### Execution
 
 **From the Visual Studio Code PowerShell terminal:**
 
@@ -139,13 +139,13 @@ gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
 ./"$name.exe"
 ```
 
-**Development environment:**
+### Development environment
 
 - Visual Studio Code
 - GCC through MSYS2 UCRT64
 - C11 standard
 - Windows
 
-**Category:**
+### Category
 
 Exercise

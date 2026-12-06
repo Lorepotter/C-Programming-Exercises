@@ -1,36 +1,36 @@
-ES.29_DivisioniMultiple
-**Versione italiana**
+# ES.29_DivisioniMultiple
+## Versione italiana
 
-Descrizione:
+### Descrizione
 
 Esegue cinque divisioni intere a partire da cinque coppie di numeri inserite dall'utente.
 
-Funzionamento del programma:
+### Funzionamento del programma
 
 Memorizza numeratori e denominatori in due vettori distinti. Per ogni coppia calcola quoziente e resto, richiedendo nuovamente il denominatore quando è uguale a zero.
 
-Inputs richiesti all'utente:
+### Inputs richiesti all'utente
 
 Cinque coppie di numeri interi; ogni denominatore deve essere diverso da zero.
 
-Outputs prodotti dal programma:
+### Outputs prodotti dal programma
 
 I risultati delle cinque divisioni, con quoziente intero e resto.
 
-Concetti di programmazione applicati:
+### Concetti di programmazione applicati
 
 Vettori paralleli, cicli `for`, operatori `/` e `%`, validazione e condizioni.
 
-File presenti nella cartella:
+### File presenti nella cartella
 
 - ES.29_DivisioniMultiple.c: codice sorgente in linguaggio C.
 - ES.29_DivisioniMultiple.exe: programma eseguibile per Windows.
 
-Compilazione:
+### Compilazione
 
 **Da terminale PowerShell di Visual Studio Code:**
 
-Comando con il nome del file:
+#### Comando con il nome del file
 
 ```
 gcc -Wall -Wextra -std=c11 ES.29_DivisioniMultiple.c -o ES.29_DivisioniMultiple.exe
@@ -38,7 +38,7 @@ gcc -Wall -Wextra -std=c11 ES.29_DivisioniMultiple.c -o ES.29_DivisioniMultiple.
 
 **Da terminale MSYS2 UCRT64:**
 
-Comando con variabile:
+#### Comando con variabile
 
 ```
 nome="ES.29_DivisioniMultiple"
@@ -46,11 +46,11 @@ gcc -Wall -Wextra -std=c11 "$nome.c" -o "$nome.exe"
 ```
 
 
-Esecuzione:
+### Esecuzione
 
 **Da terminale PowerShell di Visual Studio Code:**
 
-Comando con il nome del file:
+#### Comando con il nome del file
 
 ```
 ./ES.29_DivisioniMultiple.exe
@@ -58,20 +58,20 @@ Comando con il nome del file:
 
 **Da terminale MSYS2 UCRT64:**
 
-Comando con variabile:
+#### Comando con variabile
 
 ```
 ./"$nome.exe"
 ```
 
-Ambiente di sviluppo:
+### Ambiente di sviluppo
 
 - Visual Studio Code
 - GCC tramite MSYS2 UCRT64
 - Standard C11
 - Windows
 
-Categoria:
+### Categoria
 
 Esercitazione
 
@@ -79,38 +79,38 @@ Esercitazione
 
 ## English version
 
-# ES.29_DivisioniMultiple
+### ES.29_DivisioniMultiple
 
-**Description:**
+### Description
 
 Performs five integer divisions using five pairs of values entered by the user.
 
-**Program operation:**
+### Program operation
 
 Stores numerators and denominators in two separate arrays. It calculates quotient and remainder for each pair, requesting the denominator again if it is zero.
 
-**User input:**
+### User input
 
 Five pairs of integers; each denominator must be non-zero.
 
-**Program output:**
+### Program output
 
 The results of the five divisions, including integer quotient and remainder.
 
-**Programming concepts applied:**
+### Programming concepts applied
 
 Parallel arrays, `for` loops, `/` and `%` operators, validation and conditions.
 
-**Files in this folder:**
+### Files in this folder
 
 - ES.29_DivisioniMultiple.c: C source code.
 - ES.29_DivisioniMultiple.exe: Windows executable.
 
-**Compilation:**
+### Compilation
 
 **From the Visual Studio Code PowerShell terminal:**
 
-Compile using the file name:
+#### Compile using the file name
 
 ```
 gcc -Wall -Wextra -std=c11 ES.29_DivisioniMultiple.c -o ES.29_DivisioniMultiple.exe
@@ -118,14 +118,14 @@ gcc -Wall -Wextra -std=c11 ES.29_DivisioniMultiple.c -o ES.29_DivisioniMultiple.
 
 **From the MSYS2 UCRT64 terminal:**
 
-Compile using a variable:
+#### Compile using a variable
 
 ```
 name="ES.29_DivisioniMultiple"
 gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
 ```
 
-**Execution:**
+### Execution
 
 **From the Visual Studio Code PowerShell terminal:**
 
@@ -139,13 +139,13 @@ gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
 ./"$name.exe"
 ```
 
-**Development environment:**
+### Development environment
 
 - Visual Studio Code
 - GCC through MSYS2 UCRT64
 - C11 standard
 - Windows
 
-**Category:**
+### Category
 
 Exercise
