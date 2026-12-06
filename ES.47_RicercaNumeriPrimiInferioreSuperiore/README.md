@@ -1,4 +1,5 @@
 ES.47_RicercaNumeriPrimiInferioreSuperiore
+**Versione italiana**
 
 Descrizione:
 
@@ -73,3 +74,78 @@ Ambiente di sviluppo:
 Categoria:
 
 Esercitazione
+
+---
+
+## English version
+
+# ES.47_RicercaNumeriPrimiInferioreSuperiore
+
+**Description:**
+
+Generates ten random numbers and finds the nearest lower and higher prime number for each one.
+
+**Program operation:**
+
+Generates values from 10 to 100. Two functions search downwards and upwards for the nearest prime; a third function checks whether a value is prime.
+
+**User input:**
+
+No input required: numbers are generated randomly.
+
+**Program output:**
+
+The ten generated numbers and, for each one, the lower and higher prime numbers.
+
+**Programming concepts applied:**
+
+Functions, parameters and return values, arrays, random generation, loops and primality testing.
+
+**Files in this folder:**
+
+- ES.47_RicercaNumeriPrimiInferioreSuperiore.c: C source code.
+- ES.47_RicercaNumeriPrimiInferioreSuperiore.exe: Windows executable.
+
+**Compilation:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+Compile using the file name:
+
+```
+gcc -Wall -Wextra -std=c11 ES.47_RicercaNumeriPrimiInferioreSuperiore.c -o ES.47_RicercaNumeriPrimiInferioreSuperiore.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+Compile using a variable:
+
+```
+name="ES.47_RicercaNumeriPrimiInferioreSuperiore"
+gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
+```
+
+**Execution:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+```
+./ES.47_RicercaNumeriPrimiInferioreSuperiore.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+```
+./"$name.exe"
+```
+
+**Development environment:**
+
+- Visual Studio Code
+- GCC through MSYS2 UCRT64
+- C11 standard
+- Windows
+
+**Category:**
+
+Exercise

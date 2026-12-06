@@ -1,4 +1,5 @@
 ES.19_StampaNumeriProgressiva
+**Versione italiana**
 
 Descrizione:
 
@@ -73,3 +74,78 @@ Ambiente di sviluppo:
 Categoria:
 
 Esercitazione
+
+---
+
+## English version
+
+# ES.19_StampaNumeriProgressiva
+
+**Description:**
+
+Displays a sequence of numeric rows built from a positive integer.
+
+**Program operation:**
+
+Uses two nested loops: the outer loop determines the row number, while the inner loop prints that number as many times as its value.
+
+**User input:**
+
+One positive integer specifying the number of rows.
+
+**Program output:**
+
+A sequence of rows: the first contains one 1, the second contains two 2s, and so on.
+
+**Programming concepts applied:**
+
+Nested `for` loops, counters, formatted output and input validation.
+
+**Files in this folder:**
+
+- ES.19_StampaNumeriProgressiva.c: C source code.
+- ES.19_StampaNumeriProgressiva.exe: Windows executable.
+
+**Compilation:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+Compile using the file name:
+
+```
+gcc -Wall -Wextra -std=c11 ES.19_StampaNumeriProgressiva.c -o ES.19_StampaNumeriProgressiva.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+Compile using a variable:
+
+```
+name="ES.19_StampaNumeriProgressiva"
+gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
+```
+
+**Execution:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+```
+./ES.19_StampaNumeriProgressiva.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+```
+./"$name.exe"
+```
+
+**Development environment:**
+
+- Visual Studio Code
+- GCC through MSYS2 UCRT64
+- C11 standard
+- Windows
+
+**Category:**
+
+Exercise

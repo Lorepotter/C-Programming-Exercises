@@ -1,4 +1,5 @@
 ES.49_RiduzioneFrazioniAiMinimiTermini
+**Versione italiana**
 
 Descrizione:
 
@@ -73,3 +74,78 @@ Ambiente di sviluppo:
 Categoria:
 
 Esercitazione
+
+---
+
+## English version
+
+# ES.49_RiduzioneFrazioniAiMinimiTermini
+
+**Description:**
+
+Generates ten fractions and reduces them to their lowest terms.
+
+**Program operation:**
+
+For each fraction, generates a random numerator from 10 to 100 and a denominator between the numerator and 100. It calculates the GCD using repeated subtraction and divides both values by it.
+
+**User input:**
+
+No input required: numerators and denominators are generated randomly.
+
+**Program output:**
+
+For each fraction, the original fraction, its greatest common divisor and the reduced fraction.
+
+**Programming concepts applied:**
+
+Matrices, random generation, functions, GCD algorithm, `while` loops and integer division.
+
+**Files in this folder:**
+
+- ES.49_RiduzioneFrazioniAiMinimiTermini.c: C source code.
+- ES.49_RiduzioneFrazioniAiMinimiTermini.exe: Windows executable.
+
+**Compilation:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+Compile using the file name:
+
+```
+gcc -Wall -Wextra -std=c11 ES.49_RiduzioneFrazioniAiMinimiTermini.c -o ES.49_RiduzioneFrazioniAiMinimiTermini.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+Compile using a variable:
+
+```
+name="ES.49_RiduzioneFrazioniAiMinimiTermini"
+gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
+```
+
+**Execution:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+```
+./ES.49_RiduzioneFrazioniAiMinimiTermini.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+```
+./"$name.exe"
+```
+
+**Development environment:**
+
+- Visual Studio Code
+- GCC through MSYS2 UCRT64
+- C11 standard
+- Windows
+
+**Category:**
+
+Exercise

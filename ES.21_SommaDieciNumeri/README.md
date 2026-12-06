@@ -1,4 +1,5 @@
 ES.21_SommaDieciNumeri
+**Versione italiana**
 
 Descrizione:
 
@@ -73,3 +74,78 @@ Ambiente di sviluppo:
 Categoria:
 
 Esercitazione
+
+---
+
+## English version
+
+# ES.21_SommaDieciNumeri
+
+**Description:**
+
+Calculates the sum of ten positive integers entered by the user.
+
+**Program operation:**
+
+Reads values one at a time. Non-positive numbers are rejected and do not increase the count; the loop ends after ten valid values have been collected.
+
+**User input:**
+
+Ten positive integers; non-positive values are requested again.
+
+**Program output:**
+
+The sum of the ten valid numbers entered.
+
+**Programming concepts applied:**
+
+`do-while` loop, counter, accumulator, `continue` statement and conditions.
+
+**Files in this folder:**
+
+- ES.21_SommaDieciNumeri.c: C source code.
+- ES.21_SommaDieciNumeri.exe: Windows executable.
+
+**Compilation:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+Compile using the file name:
+
+```
+gcc -Wall -Wextra -std=c11 ES.21_SommaDieciNumeri.c -o ES.21_SommaDieciNumeri.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+Compile using a variable:
+
+```
+name="ES.21_SommaDieciNumeri"
+gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
+```
+
+**Execution:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+```
+./ES.21_SommaDieciNumeri.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+```
+./"$name.exe"
+```
+
+**Development environment:**
+
+- Visual Studio Code
+- GCC through MSYS2 UCRT64
+- C11 standard
+- Windows
+
+**Category:**
+
+Exercise

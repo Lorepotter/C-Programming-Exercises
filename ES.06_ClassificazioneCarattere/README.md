@@ -1,4 +1,5 @@
-ES.6_ClassificazioneCarattere
+ES.06_ClassificazioneCarattere
+**Versione italiana**
 
 Descrizione:
 
@@ -22,8 +23,8 @@ Tipo `char`, confronti tra caratteri, intervalli ASCII e struttura `if-else if-e
 
 File presenti nella cartella:
 
-- ES.6_ClassificazioneCarattere.c: codice sorgente in linguaggio C.
-- ES.6_ClassificazioneCarattere.exe: programma eseguibile per Windows.
+- ES.06_ClassificazioneCarattere.c: codice sorgente in linguaggio C.
+- ES.06_ClassificazioneCarattere.exe: programma eseguibile per Windows.
 
 Compilazione:
 
@@ -32,7 +33,7 @@ Compilazione:
 Comando con il nome del file:
 
 ```
-gcc -Wall -Wextra -std=c11 ES.6_ClassificazioneCarattere.c -o ES.6_ClassificazioneCarattere.exe
+gcc -Wall -Wextra -std=c11 ES.06_ClassificazioneCarattere.c -o ES.06_ClassificazioneCarattere.exe
 ```
 
 **Da terminale MSYS2 UCRT64:**
@@ -40,7 +41,7 @@ gcc -Wall -Wextra -std=c11 ES.6_ClassificazioneCarattere.c -o ES.6_Classificazio
 Comando con variabile:
 
 ```
-nome="ES.6_ClassificazioneCarattere"
+nome="ES.06_ClassificazioneCarattere"
 gcc -Wall -Wextra -std=c11 "$nome.c" -o "$nome.exe"
 ```
 
@@ -52,7 +53,7 @@ Esecuzione:
 Comando con il nome del file:
 
 ```
-./ES.6_ClassificazioneCarattere.exe
+./ES.06_ClassificazioneCarattere.exe
 ```
 
 **Da terminale MSYS2 UCRT64:**
@@ -73,3 +74,78 @@ Ambiente di sviluppo:
 Categoria:
 
 Esercitazione
+
+---
+
+## English version
+
+# ES.06_ClassificazioneCarattere
+
+**Description:**
+
+Classifies a character as a digit, lowercase letter, uppercase letter or other symbol.
+
+**Program operation:**
+
+Reads a character and checks its code against the ASCII ranges for digits and letters. If it does not belong to any range, it is classified as non-alphanumeric.
+
+**User input:**
+
+A single character.
+
+**Program output:**
+
+The category to which the entered character belongs.
+
+**Programming concepts applied:**
+
+`char` type, character comparisons, ASCII ranges and `if-else if-else` structure.
+
+**Files in this folder:**
+
+- ES.06_ClassificazioneCarattere.c: C source code.
+- ES.06_ClassificazioneCarattere.exe: Windows executable.
+
+**Compilation:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+Compile using the file name:
+
+```
+gcc -Wall -Wextra -std=c11 ES.06_ClassificazioneCarattere.c -o ES.06_ClassificazioneCarattere.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+Compile using a variable:
+
+```
+name="ES.06_ClassificazioneCarattere"
+gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
+```
+
+**Execution:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+```
+./ES.06_ClassificazioneCarattere.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+```
+./"$name.exe"
+```
+
+**Development environment:**
+
+- Visual Studio Code
+- GCC through MSYS2 UCRT64
+- C11 standard
+- Windows
+
+**Category:**
+
+Exercise

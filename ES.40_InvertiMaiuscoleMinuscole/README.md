@@ -1,4 +1,5 @@
 ES.40_InvertiMaiuscoleMinuscole
+**Versione italiana**
 
 Descrizione:
 
@@ -73,3 +74,78 @@ Ambiente di sviluppo:
 Categoria:
 
 Esercitazione
+
+---
+
+## English version
+
+# ES.40_InvertiMaiuscoleMinuscole
+
+**Description:**
+
+Changes uppercase letters to lowercase and lowercase letters to uppercase in a sentence, leaving other characters unchanged.
+
+**Program operation:**
+
+Scans the sentence character by character. Uppercase letters are converted to lowercase and lowercase letters to uppercase; spaces, digits and symbols remain unchanged.
+
+**User input:**
+
+A sentence of up to 49 characters.
+
+**Program output:**
+
+The sentence with uppercase and lowercase letters swapped.
+
+**Programming concepts applied:**
+
+Strings, character arrays, `for` loop, character comparisons and conversion using ASCII codes.
+
+**Files in this folder:**
+
+- ES.40_InvertiMaiuscoleMinuscole.c: C source code.
+- ES.40_InvertiMaiuscoleMinuscole.exe: Windows executable.
+
+**Compilation:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+Compile using the file name:
+
+```
+gcc -Wall -Wextra -std=c11 ES.40_InvertiMaiuscoleMinuscole.c -o ES.40_InvertiMaiuscoleMinuscole.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+Compile using a variable:
+
+```
+name="ES.40_InvertiMaiuscoleMinuscole"
+gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
+```
+
+**Execution:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+```
+./ES.40_InvertiMaiuscoleMinuscole.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+```
+./"$name.exe"
+```
+
+**Development environment:**
+
+- Visual Studio Code
+- GCC through MSYS2 UCRT64
+- C11 standard
+- Windows
+
+**Category:**
+
+Exercise

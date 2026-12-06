@@ -1,4 +1,5 @@
 ES.53_DivisionePerSommePuntatori
+**Versione italiana**
 
 Descrizione:
 
@@ -73,3 +74,78 @@ Ambiente di sviluppo:
 Categoria:
 
 Esercitazione
+
+---
+
+## English version
+
+# ES.53_DivisionePerSommePuntatori
+
+**Description:**
+
+Calculates the quotient and remainder of ten divisions using repeated addition.
+
+**Program operation:**
+
+Generates an array of ten random numbers from 0 to 50 and requests a positive divisor. For each element, it calculates the quotient by repeatedly adding the divisor and obtains the remainder by subtraction; the function returns results through pointers.
+
+**User input:**
+
+One integer divisor greater than zero.
+
+**Program output:**
+
+The generated array and the quotient and remainder of each element divided by the divisor.
+
+**Programming concepts applied:**
+
+Arrays, functions, pointers, output parameters, `while` loops, repeated addition and input validation.
+
+**Files in this folder:**
+
+- ES.53_DivisionePerSommePuntatori.c: C source code.
+- ES.53_DivisionePerSommePuntatori.exe: Windows executable.
+
+**Compilation:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+Compile using the file name:
+
+```
+gcc -Wall -Wextra -std=c11 ES.53_DivisionePerSommePuntatori.c -o ES.53_DivisionePerSommePuntatori.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+Compile using a variable:
+
+```
+name="ES.53_DivisionePerSommePuntatori"
+gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
+```
+
+**Execution:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+```
+./ES.53_DivisionePerSommePuntatori.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+```
+./"$name.exe"
+```
+
+**Development environment:**
+
+- Visual Studio Code
+- GCC through MSYS2 UCRT64
+- C11 standard
+- Windows
+
+**Category:**
+
+Exercise

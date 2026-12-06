@@ -1,4 +1,5 @@
-ES.1_AnalisiInput
+ES.01_AnalisiInput
+**Versione italiana**
 
 Descrizione:
 
@@ -22,8 +23,8 @@ Variabili di tipo `int` e `char`, input con `scanf`, condizioni `if`, operatori 
 
 File presenti nella cartella:
 
-- ES.1_AnalisiInput.c: codice sorgente in linguaggio C.
-- ES.1_AnalisiInput.exe: programma eseguibile per Windows.
+- ES.01_AnalisiInput.c: codice sorgente in linguaggio C.
+- ES.01_AnalisiInput.exe: programma eseguibile per Windows.
 
 Compilazione:
 
@@ -32,7 +33,7 @@ Compilazione:
 Comando con il nome del file:
 
 ```
-gcc -Wall -Wextra -std=c11 ES.1_AnalisiInput.c -o ES.1_AnalisiInput.exe
+gcc -Wall -Wextra -std=c11 ES.01_AnalisiInput.c -o ES.01_AnalisiInput.exe
 ```
 
 **Da terminale MSYS2 UCRT64:**
@@ -40,7 +41,7 @@ gcc -Wall -Wextra -std=c11 ES.1_AnalisiInput.c -o ES.1_AnalisiInput.exe
 Comando con variabile:
 
 ```
-nome="ES.1_AnalisiInput"
+nome="ES.01_AnalisiInput"
 gcc -Wall -Wextra -std=c11 "$nome.c" -o "$nome.exe"
 ```
 
@@ -52,7 +53,7 @@ Esecuzione:
 Comando con il nome del file:
 
 ```
-./ES.1_AnalisiInput.exe
+./ES.01_AnalisiInput.exe
 ```
 
 **Da terminale MSYS2 UCRT64:**
@@ -73,3 +74,78 @@ Ambiente di sviluppo:
 Categoria:
 
 Esercitazione
+
+---
+
+## English version
+
+# ES.01_AnalisiInput
+
+**Description:**
+
+Checks an integer against specified numeric ranges and distinguishes uppercase from lowercase letters.
+
+**Program operation:**
+
+Reads an integer and a character. Independent conditions check the numeric ranges and determine whether the character is a lowercase or uppercase letter.
+
+**User input:**
+
+One integer and one character.
+
+**Program output:**
+
+Messages describing the recognized numeric ranges and the type of letter.
+
+**Programming concepts applied:**
+
+`int` and `char` variables, input with `scanf`, `if` conditions, relational operators and character ranges.
+
+**Files in this folder:**
+
+- ES.01_AnalisiInput.c: C source code.
+- ES.01_AnalisiInput.exe: Windows executable.
+
+**Compilation:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+Compile using the file name:
+
+```
+gcc -Wall -Wextra -std=c11 ES.01_AnalisiInput.c -o ES.01_AnalisiInput.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+Compile using a variable:
+
+```
+name="ES.01_AnalisiInput"
+gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
+```
+
+**Execution:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+```
+./ES.01_AnalisiInput.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+```
+./"$name.exe"
+```
+
+**Development environment:**
+
+- Visual Studio Code
+- GCC through MSYS2 UCRT64
+- C11 standard
+- Windows
+
+**Category:**
+
+Exercise

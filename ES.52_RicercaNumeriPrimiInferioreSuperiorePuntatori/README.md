@@ -1,4 +1,5 @@
 ES.52_RicercaNumeriPrimiInferioreSuperiorePuntatori
+**Versione italiana**
 
 Descrizione:
 
@@ -73,3 +74,78 @@ Ambiente di sviluppo:
 Categoria:
 
 Esercitazione
+
+---
+
+## English version
+
+# ES.52_RicercaNumeriPrimiInferioreSuperiorePuntatori
+
+**Description:**
+
+Generates ten random numbers and finds the nearest lower and higher prime number for each one.
+
+**Program operation:**
+
+Generates values from 10 to 100. One function checks primality; another searches in both directions for the nearest primes and returns the results through pointer parameters.
+
+**User input:**
+
+No input required: numbers are generated randomly.
+
+**Program output:**
+
+The generated numbers and, for each one, the nearest lower and higher prime numbers.
+
+**Programming concepts applied:**
+
+Arrays, functions, pointers, output parameters, random generation, loops and prime-number testing.
+
+**Files in this folder:**
+
+- ES.52_RicercaNumeriPrimiInferioreSuperiorePuntatori.c: C source code.
+- ES.52_RicercaNumeriPrimiInferioreSuperiorePuntatori.exe: Windows executable.
+
+**Compilation:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+Compile using the file name:
+
+```
+gcc -Wall -Wextra -std=c11 ES.52_RicercaNumeriPrimiInferioreSuperiorePuntatori.c -o ES.52_RicercaNumeriPrimiInferioreSuperiorePuntatori.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+Compile using a variable:
+
+```
+name="ES.52_RicercaNumeriPrimiInferioreSuperiorePuntatori"
+gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
+```
+
+**Execution:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+```
+./ES.52_RicercaNumeriPrimiInferioreSuperiorePuntatori.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+```
+./"$name.exe"
+```
+
+**Development environment:**
+
+- Visual Studio Code
+- GCC through MSYS2 UCRT64
+- C11 standard
+- Windows
+
+**Category:**
+
+Exercise

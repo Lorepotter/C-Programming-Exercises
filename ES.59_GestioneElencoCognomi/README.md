@@ -1,4 +1,5 @@
 ES.59_GestioneElencoCognomi
+**Versione italiana**
 
 Descrizione:
 
@@ -73,3 +74,78 @@ Ambiente di sviluppo:
 Categoria:
 
 Esercitazione
+
+---
+
+## English version
+
+# ES.59_GestioneElencoCognomi
+
+**Description:**
+
+Manages a list of surnames, allowing an item to be added, displayed and deleted.
+
+**Program operation:**
+
+Reads surnames until `fine` is entered or the maximum capacity is reached. It then asks for a surname to delete; if found, subsequent elements are shifted to keep the list compact.
+
+**User input:**
+
+A sequence of surnames and the surname to search for deletion; `fine`, `Fine` or `FINE` ends input.
+
+**Program output:**
+
+The surname list, the search and deletion result and the updated list.
+
+**Programming concepts applied:**
+
+String arrays, functions, `strcmp`, `strcpy`, sequential search, deletion and shifting elements.
+
+**Files in this folder:**
+
+- ES.59_GestioneElencoCognomi.c: C source code.
+- ES.59_GestioneElencoCognomi.exe: Windows executable.
+
+**Compilation:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+Compile using the file name:
+
+```
+gcc -Wall -Wextra -std=c11 ES.59_GestioneElencoCognomi.c -o ES.59_GestioneElencoCognomi.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+Compile using a variable:
+
+```
+name="ES.59_GestioneElencoCognomi"
+gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
+```
+
+**Execution:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+```
+./ES.59_GestioneElencoCognomi.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+```
+./"$name.exe"
+```
+
+**Development environment:**
+
+- Visual Studio Code
+- GCC through MSYS2 UCRT64
+- C11 standard
+- Windows
+
+**Category:**
+
+Exercise

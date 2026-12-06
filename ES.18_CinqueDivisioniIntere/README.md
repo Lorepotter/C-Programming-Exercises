@@ -1,4 +1,5 @@
 ES.18_CinqueDivisioniIntere
+**Versione italiana**
 
 Descrizione:
 
@@ -73,3 +74,78 @@ Ambiente di sviluppo:
 Categoria:
 
 Esercitazione
+
+---
+
+## English version
+
+# ES.18_CinqueDivisioniIntere
+
+**Description:**
+
+Performs five integer divisions, calculating the quotient and remainder for each pair of values.
+
+**Program operation:**
+
+Reads five numerator-denominator pairs. If a denominator is non-zero, it calculates quotient and remainder; otherwise it reports the error and moves to the next pair.
+
+**User input:**
+
+Five pairs of integers, each consisting of a numerator and denominator.
+
+**Program output:**
+
+The quotient and remainder for each valid pair, or an error message for an invalid division.
+
+**Programming concepts applied:**
+
+`for` loop, `/` and `%` operators, conditions and division-by-zero checking.
+
+**Files in this folder:**
+
+- ES.18_CinqueDivisioniIntere.c: C source code.
+- ES.18_CinqueDivisioniIntere.exe: Windows executable.
+
+**Compilation:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+Compile using the file name:
+
+```
+gcc -Wall -Wextra -std=c11 ES.18_CinqueDivisioniIntere.c -o ES.18_CinqueDivisioniIntere.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+Compile using a variable:
+
+```
+name="ES.18_CinqueDivisioniIntere"
+gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
+```
+
+**Execution:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+```
+./ES.18_CinqueDivisioniIntere.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+```
+./"$name.exe"
+```
+
+**Development environment:**
+
+- Visual Studio Code
+- GCC through MSYS2 UCRT64
+- C11 standard
+- Windows
+
+**Category:**
+
+Exercise

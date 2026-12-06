@@ -1,4 +1,5 @@
 ES.61_CalcoloPerimetroTriangolo
+**Versione italiana**
 
 Descrizione:
 
@@ -73,3 +74,78 @@ Ambiente di sviluppo:
 Categoria:
 
 Esercitazione
+
+---
+
+## English version
+
+# ES.61_CalcoloPerimetroTriangolo
+
+**Description:**
+
+Calculates the perimeter of a triangle from the coordinates of its three vertices.
+
+**Program operation:**
+
+Reads the coordinates of the three points. A function calculates the Euclidean distance between consecutive vertices; the program adds the three side lengths to obtain the perimeter.
+
+**User input:**
+
+The X and Y coordinates of the triangle's three vertices.
+
+**Program output:**
+
+The vertex coordinates, the lengths of the three sides and the total perimeter.
+
+**Programming concepts applied:**
+
+`struct` structures, arrays of structures, functions, Euclidean distance, `sqrtf`, real-number operations and `for` loop.
+
+**Files in this folder:**
+
+- ES.61_CalcoloPerimetroTriangolo.c: C source code.
+- ES.61_CalcoloPerimetroTriangolo.exe: Windows executable.
+
+**Compilation:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+Compile using the file name:
+
+```
+gcc -Wall -Wextra -std=c11 ES.61_CalcoloPerimetroTriangolo.c -o ES.61_CalcoloPerimetroTriangolo.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+Compile using a variable:
+
+```
+name="ES.61_CalcoloPerimetroTriangolo"
+gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
+```
+
+**Execution:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+```
+./ES.61_CalcoloPerimetroTriangolo.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+```
+./"$name.exe"
+```
+
+**Development environment:**
+
+- Visual Studio Code
+- GCC through MSYS2 UCRT64
+- C11 standard
+- Windows
+
+**Category:**
+
+Exercise

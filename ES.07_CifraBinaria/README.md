@@ -1,4 +1,5 @@
-ES.7_CifraBinaria
+ES.07_CifraBinaria
+**Versione italiana**
 
 Descrizione:
 
@@ -22,8 +23,8 @@ Istruzione `switch`, `case`, `break`, `default` e selezione multipla.
 
 File presenti nella cartella:
 
-- ES.7_CifraBinaria.c: codice sorgente in linguaggio C.
-- ES.7_CifraBinaria.exe: programma eseguibile per Windows.
+- ES.07_CifraBinaria.c: codice sorgente in linguaggio C.
+- ES.07_CifraBinaria.exe: programma eseguibile per Windows.
 
 Compilazione:
 
@@ -32,7 +33,7 @@ Compilazione:
 Comando con il nome del file:
 
 ```
-gcc -Wall -Wextra -std=c11 ES.7_CifraBinaria.c -o ES.7_CifraBinaria.exe
+gcc -Wall -Wextra -std=c11 ES.07_CifraBinaria.c -o ES.07_CifraBinaria.exe
 ```
 
 **Da terminale MSYS2 UCRT64:**
@@ -40,7 +41,7 @@ gcc -Wall -Wextra -std=c11 ES.7_CifraBinaria.c -o ES.7_CifraBinaria.exe
 Comando con variabile:
 
 ```
-nome="ES.7_CifraBinaria"
+nome="ES.07_CifraBinaria"
 gcc -Wall -Wextra -std=c11 "$nome.c" -o "$nome.exe"
 ```
 
@@ -52,7 +53,7 @@ Esecuzione:
 Comando con il nome del file:
 
 ```
-./ES.7_CifraBinaria.exe
+./ES.07_CifraBinaria.exe
 ```
 
 **Da terminale MSYS2 UCRT64:**
@@ -73,3 +74,78 @@ Ambiente di sviluppo:
 Categoria:
 
 Esercitazione
+
+---
+
+## English version
+
+# ES.07_CifraBinaria
+
+**Description:**
+
+Determines whether an entered value is one of the two binary digits.
+
+**Program operation:**
+
+Uses a `switch` statement to distinguish 0 and 1; all other values are handled by the default case.
+
+**User input:**
+
+One integer.
+
+**Program output:**
+
+The spoken name of digit 0 or 1, or a message indicating that the value is not a binary digit.
+
+**Programming concepts applied:**
+
+`switch`, `case`, `break`, `default` and multi-way selection.
+
+**Files in this folder:**
+
+- ES.07_CifraBinaria.c: C source code.
+- ES.07_CifraBinaria.exe: Windows executable.
+
+**Compilation:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+Compile using the file name:
+
+```
+gcc -Wall -Wextra -std=c11 ES.07_CifraBinaria.c -o ES.07_CifraBinaria.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+Compile using a variable:
+
+```
+name="ES.07_CifraBinaria"
+gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
+```
+
+**Execution:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+```
+./ES.07_CifraBinaria.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+```
+./"$name.exe"
+```
+
+**Development environment:**
+
+- Visual Studio Code
+- GCC through MSYS2 UCRT64
+- C11 standard
+- Windows
+
+**Category:**
+
+Exercise

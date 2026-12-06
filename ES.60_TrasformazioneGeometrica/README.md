@@ -1,4 +1,5 @@
 ES.60_TrasformazioneGeometrica
+**Versione italiana**
 
 Descrizione:
 
@@ -73,3 +74,78 @@ Ambiente di sviluppo:
 Categoria:
 
 Esercitazione
+
+---
+
+## English version
+
+# ES.60_TrasformazioneGeometrica
+
+**Description:**
+
+Applies central symmetry to the vertices of a polygon represented by three points in the Cartesian plane.
+
+**Program operation:**
+
+Randomly generates the coordinates of the three vertices. It reads the centre of symmetry and calculates the reflection of each point using the relationship between the point and centre coordinates.
+
+**User input:**
+
+The X and Y coordinates of the centre of symmetry.
+
+**Program output:**
+
+The coordinates of the three original vertices and their corresponding reflected vertices.
+
+**Programming concepts applied:**
+
+`struct` structures, arrays of structures, functions that receive and return structures, Cartesian coordinates, `float` values and random generation.
+
+**Files in this folder:**
+
+- ES.60_TrasformazioneGeometrica.c: C source code.
+- ES.60_TrasformazioneGeometrica.exe: Windows executable.
+
+**Compilation:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+Compile using the file name:
+
+```
+gcc -Wall -Wextra -std=c11 ES.60_TrasformazioneGeometrica.c -o ES.60_TrasformazioneGeometrica.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+Compile using a variable:
+
+```
+name="ES.60_TrasformazioneGeometrica"
+gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
+```
+
+**Execution:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+```
+./ES.60_TrasformazioneGeometrica.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+```
+./"$name.exe"
+```
+
+**Development environment:**
+
+- Visual Studio Code
+- GCC through MSYS2 UCRT64
+- C11 standard
+- Windows
+
+**Category:**
+
+Exercise

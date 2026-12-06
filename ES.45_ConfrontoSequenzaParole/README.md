@@ -1,4 +1,5 @@
 ES.45_ConfrontoSequenzaParole
+**Versione italiana**
 
 Descrizione:
 
@@ -73,3 +74,78 @@ Ambiente di sviluppo:
 Categoria:
 
 Esercitazione
+
+---
+
+## English version
+
+# ES.45_ConfrontoSequenzaParole
+
+**Description:**
+
+Compares a sequence of words with the first entered word and selects the subsequent words that are greater in lexicographical order.
+
+**Program operation:**
+
+Reads up to 50 words and stops when `fine` is entered (also accepting an initial capital letter). It compares subsequent words with the first and concatenates the lexicographically greater ones into a result string.
+
+**User input:**
+
+Up to 50 words, each up to 20 characters long; `fine`, `Fine` or `FINE` ends input.
+
+**Program output:**
+
+The first word, the number of subsequent words that are greater lexicographically and the list of those words.
+
+**Programming concepts applied:**
+
+Two-dimensional character arrays, strings, `strcmp`, `strcat`, loops, lexicographical comparison and sentinel-word termination.
+
+**Files in this folder:**
+
+- ES.45_ConfrontoSequenzaParole.c: C source code.
+- ES.45_ConfrontoSequenzaParole.exe: Windows executable.
+
+**Compilation:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+Compile using the file name:
+
+```
+gcc -Wall -Wextra -std=c11 ES.45_ConfrontoSequenzaParole.c -o ES.45_ConfrontoSequenzaParole.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+Compile using a variable:
+
+```
+name="ES.45_ConfrontoSequenzaParole"
+gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
+```
+
+**Execution:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+```
+./ES.45_ConfrontoSequenzaParole.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+```
+./"$name.exe"
+```
+
+**Development environment:**
+
+- Visual Studio Code
+- GCC through MSYS2 UCRT64
+- C11 standard
+- Windows
+
+**Category:**
+
+Exercise

@@ -1,4 +1,5 @@
 ES.56_GenerazioneVettoreOrdinato
+**Versione italiana**
 
 Descrizione:
 
@@ -73,3 +74,78 @@ Ambiente di sviluppo:
 Categoria:
 
 Esercitazione
+
+---
+
+## English version
+
+# ES.56_GenerazioneVettoreOrdinato
+
+**Description:**
+
+Generates an array of ten distinct real numbers and keeps them sorted in ascending order.
+
+**Program operation:**
+
+Generates random values with one decimal place, checks that they are not already present and inserts each one in the correct position. Subsequent elements are shifted to preserve the order.
+
+**User input:**
+
+No input required: real numbers are generated randomly.
+
+**Program output:**
+
+The complete array sorted in ascending order.
+
+**Programming concepts applied:**
+
+Arrays, functions, sequential search, sorted insertion, shifting elements, random generation and `float` values.
+
+**Files in this folder:**
+
+- ES.56_GenerazioneVettoreOrdinato.c: C source code.
+- ES.56_GenerazioneVettoreOrdinato.exe: Windows executable.
+
+**Compilation:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+Compile using the file name:
+
+```
+gcc -Wall -Wextra -std=c11 ES.56_GenerazioneVettoreOrdinato.c -o ES.56_GenerazioneVettoreOrdinato.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+Compile using a variable:
+
+```
+name="ES.56_GenerazioneVettoreOrdinato"
+gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
+```
+
+**Execution:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+```
+./ES.56_GenerazioneVettoreOrdinato.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+```
+./"$name.exe"
+```
+
+**Development environment:**
+
+- Visual Studio Code
+- GCC through MSYS2 UCRT64
+- C11 standard
+- Windows
+
+**Category:**
+
+Exercise

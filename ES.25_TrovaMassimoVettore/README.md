@@ -1,4 +1,5 @@
 ES.25_TrovaMassimoVettore
+**Versione italiana**
 
 Descrizione:
 
@@ -73,3 +74,78 @@ Ambiente di sviluppo:
 Categoria:
 
 Esercitazione
+
+---
+
+## English version
+
+# ES.25_TrovaMassimoVettore
+
+**Description:**
+
+Generates an array of random integers and finds the maximum value and its position.
+
+**Program operation:**
+
+Fills a ten-element array with random values from -50 to 50, then scans it while keeping track of the maximum and its index.
+
+**User input:**
+
+No input required: values are generated randomly.
+
+**Program output:**
+
+The array elements, the maximum value and its position, shown as both position and index.
+
+**Programming concepts applied:**
+
+Arrays, random generation with `rand`, initialization with `srand`, `for` loop, maximum search and indices.
+
+**Files in this folder:**
+
+- ES.25_TrovaMassimoVettore.c: C source code.
+- ES.25_TrovaMassimoVettore.exe: Windows executable.
+
+**Compilation:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+Compile using the file name:
+
+```
+gcc -Wall -Wextra -std=c11 ES.25_TrovaMassimoVettore.c -o ES.25_TrovaMassimoVettore.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+Compile using a variable:
+
+```
+name="ES.25_TrovaMassimoVettore"
+gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
+```
+
+**Execution:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+```
+./ES.25_TrovaMassimoVettore.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+```
+./"$name.exe"
+```
+
+**Development environment:**
+
+- Visual Studio Code
+- GCC through MSYS2 UCRT64
+- C11 standard
+- Windows
+
+**Category:**
+
+Exercise

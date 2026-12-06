@@ -1,4 +1,5 @@
 ES.65_Generazione5NumeriNegativi
+**Versione italiana**
 
 Descrizione:
 
@@ -73,3 +74,78 @@ Ambiente di sviluppo:
 Categoria:
 
 Esercizio di programmazione
+
+---
+
+## English version
+
+# ES.65_Generazione5NumeriNegativi
+
+**Description:**
+
+Generates random integers and displays the first five negative values obtained.
+
+**Program operation:**
+
+Initializes the random number generator and keeps drawing numbers from -100 to 100. Each negative value is printed; counters ensure that only five values are collected and stop the loop after the fifth.
+
+**User input:**
+
+No input required: values are generated randomly.
+
+**Program output:**
+
+The first five negative numbers generated, in the order in which they are obtained.
+
+**Programming concepts applied:**
+
+Random-generation functions, `do-while` loop, conditions, counters/flags and use of `srand` and `rand`.
+
+**Files in this folder:**
+
+- ES.65_Generazione5NumeriNegativi.c: C source code.
+- ES.65_Generazione5NumeriNegativi.exe: Windows executable.
+
+**Compilation:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+Compile using the file name:
+
+```
+gcc -Wall -Wextra -std=c11 ES.65_Generazione5NumeriNegativi.c -o ES.65_Generazione5NumeriNegativi.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+Compile using a variable:
+
+```
+name="ES.65_Generazione5NumeriNegativi"
+gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
+```
+
+**Execution:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+```
+./ES.65_Generazione5NumeriNegativi.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+```
+./"$name.exe"
+```
+
+**Development environment:**
+
+- Visual Studio Code
+- GCC through MSYS2 UCRT64
+- C11 standard
+- Windows
+
+**Category:**
+
+Programming exercise

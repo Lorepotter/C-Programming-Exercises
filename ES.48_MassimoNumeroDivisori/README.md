@@ -1,4 +1,5 @@
 ES.48_MassimoNumeroDivisori
+**Versione italiana**
 
 Descrizione:
 
@@ -73,3 +74,78 @@ Ambiente di sviluppo:
 Categoria:
 
 Esercitazione
+
+---
+
+## English version
+
+# ES.48_MassimoNumeroDivisori
+
+**Description:**
+
+Generates ten positive integers and finds the one with the greatest number of divisors.
+
+**Program operation:**
+
+Generates an array of ten random values from 1 to 100. A function counts the divisors of a number; the program compares the counts and keeps the value with the most divisors.
+
+**User input:**
+
+No input required: numbers are generated randomly.
+
+**Program output:**
+
+The generated numbers, the value with the most divisors and its divisor count.
+
+**Programming concepts applied:**
+
+Functions, arrays, loops, modulo operator, divisor counting and maximum search.
+
+**Files in this folder:**
+
+- ES.48_MassimoNumeroDivisori.c: C source code.
+- ES.48_MassimoNumeroDivisori.exe: Windows executable.
+
+**Compilation:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+Compile using the file name:
+
+```
+gcc -Wall -Wextra -std=c11 ES.48_MassimoNumeroDivisori.c -o ES.48_MassimoNumeroDivisori.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+Compile using a variable:
+
+```
+name="ES.48_MassimoNumeroDivisori"
+gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
+```
+
+**Execution:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+```
+./ES.48_MassimoNumeroDivisori.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+```
+./"$name.exe"
+```
+
+**Development environment:**
+
+- Visual Studio Code
+- GCC through MSYS2 UCRT64
+- C11 standard
+- Windows
+
+**Category:**
+
+Exercise

@@ -1,4 +1,5 @@
 ES.34_SommaRighe
+**Versione italiana**
 
 Descrizione:
 
@@ -73,3 +74,78 @@ Ambiente di sviluppo:
 Categoria:
 
 Esercitazione
+
+---
+
+## English version
+
+# ES.34_SommaRighe
+
+**Description:**
+
+Generates an integer matrix and calculates the sum of the elements in each row.
+
+**Program operation:**
+
+Fills a 5×12 matrix with random values from -40 to 40. For each row, it resets an accumulator and adds all elements in that row.
+
+**User input:**
+
+No input required: the matrix is generated randomly.
+
+**Program output:**
+
+The generated matrix and the sum of the elements in each row.
+
+**Programming concepts applied:**
+
+Matrices, nested `for` loops, accumulator, random generation and row-based access.
+
+**Files in this folder:**
+
+- ES.34_SommaRighe.c: C source code.
+- ES.34_SommaRighe.exe: Windows executable.
+
+**Compilation:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+Compile using the file name:
+
+```
+gcc -Wall -Wextra -std=c11 ES.34_SommaRighe.c -o ES.34_SommaRighe.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+Compile using a variable:
+
+```
+name="ES.34_SommaRighe"
+gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
+```
+
+**Execution:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+```
+./ES.34_SommaRighe.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+```
+./"$name.exe"
+```
+
+**Development environment:**
+
+- Visual Studio Code
+- GCC through MSYS2 UCRT64
+- C11 standard
+- Windows
+
+**Category:**
+
+Exercise

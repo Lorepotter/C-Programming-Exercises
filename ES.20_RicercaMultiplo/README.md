@@ -1,4 +1,5 @@
 ES.20_RicercaMultiplo
+**Versione italiana**
 
 Descrizione:
 
@@ -73,3 +74,78 @@ Ambiente di sviluppo:
 Categoria:
 
 Esercitazione
+
+---
+
+## English version
+
+# ES.20_RicercaMultiplo
+
+**Description:**
+
+Finds the largest positive multiple of a number that does not exceed 100.
+
+**Program operation:**
+
+Checks values from 100 downwards and tests which one is divisible by the entered number. It stops at the first multiple found.
+
+**User input:**
+
+One positive integer.
+
+**Program output:**
+
+The largest multiple not greater than 100, or a message if no positive multiple exists in the range.
+
+**Programming concepts applied:**
+
+`for` loop, modulo operator, `break` statement, conditions and sequential search.
+
+**Files in this folder:**
+
+- ES.20_RicercaMultiplo.c: C source code.
+- ES.20_RicercaMultiplo.exe: Windows executable.
+
+**Compilation:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+Compile using the file name:
+
+```
+gcc -Wall -Wextra -std=c11 ES.20_RicercaMultiplo.c -o ES.20_RicercaMultiplo.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+Compile using a variable:
+
+```
+name="ES.20_RicercaMultiplo"
+gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
+```
+
+**Execution:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+```
+./ES.20_RicercaMultiplo.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+```
+./"$name.exe"
+```
+
+**Development environment:**
+
+- Visual Studio Code
+- GCC through MSYS2 UCRT64
+- C11 standard
+- Windows
+
+**Category:**
+
+Exercise

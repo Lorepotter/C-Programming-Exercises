@@ -1,4 +1,5 @@
 ES.13_VerificaParita
+**Versione italiana**
 
 Descrizione:
 
@@ -73,3 +74,78 @@ Ambiente di sviluppo:
 Categoria:
 
 Esercitazione
+
+---
+
+## English version
+
+# ES.13_VerificaParita
+
+**Description:**
+
+Determines whether a sequence of positive integers contains even or odd values.
+
+**Program operation:**
+
+Reads numbers in sequence and uses the remainder after division by 2 to determine the parity of each positive value. A negative number stops the loop.
+
+**User input:**
+
+A sequence of integers; a negative number terminates the program.
+
+**Program output:**
+
+For each positive number, a message stating whether it is even or odd.
+
+**Programming concepts applied:**
+
+`do-while` loop, modulo operator, `if-else` conditions and sentinel value.
+
+**Files in this folder:**
+
+- ES.13_VerificaParita.c: C source code.
+- ES.13_VerificaParita.exe: Windows executable.
+
+**Compilation:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+Compile using the file name:
+
+```
+gcc -Wall -Wextra -std=c11 ES.13_VerificaParita.c -o ES.13_VerificaParita.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+Compile using a variable:
+
+```
+name="ES.13_VerificaParita"
+gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
+```
+
+**Execution:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+```
+./ES.13_VerificaParita.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+```
+./"$name.exe"
+```
+
+**Development environment:**
+
+- Visual Studio Code
+- GCC through MSYS2 UCRT64
+- C11 standard
+- Windows
+
+**Category:**
+
+Exercise

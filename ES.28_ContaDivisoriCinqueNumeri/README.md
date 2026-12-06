@@ -1,4 +1,5 @@
 ES.28_ContaDivisoriCinqueNumeri
+**Versione italiana**
 
 Descrizione:
 
@@ -73,3 +74,78 @@ Ambiente di sviluppo:
 Categoria:
 
 Esercitazione
+
+---
+
+## English version
+
+# ES.28_ContaDivisoriCinqueNumeri
+
+**Description:**
+
+Counts the divisors of each of five positive integers.
+
+**Program operation:**
+
+Reads five values, repeating the prompt until each is positive. For every number, tests all values from 1 to the number itself and counts exact divisors.
+
+**User input:**
+
+Five positive integers.
+
+**Program output:**
+
+The number of divisors of each entered value.
+
+**Programming concepts applied:**
+
+Arrays, nested `for` loops, modulo operator, counters and input validation.
+
+**Files in this folder:**
+
+- ES.28_ContaDivisoriCinqueNumeri.c: C source code.
+- ES.28_ContaDivisoriCinqueNumeri.exe: Windows executable.
+
+**Compilation:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+Compile using the file name:
+
+```
+gcc -Wall -Wextra -std=c11 ES.28_ContaDivisoriCinqueNumeri.c -o ES.28_ContaDivisoriCinqueNumeri.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+Compile using a variable:
+
+```
+name="ES.28_ContaDivisoriCinqueNumeri"
+gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
+```
+
+**Execution:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+```
+./ES.28_ContaDivisoriCinqueNumeri.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+```
+./"$name.exe"
+```
+
+**Development environment:**
+
+- Visual Studio Code
+- GCC through MSYS2 UCRT64
+- C11 standard
+- Windows
+
+**Category:**
+
+Exercise

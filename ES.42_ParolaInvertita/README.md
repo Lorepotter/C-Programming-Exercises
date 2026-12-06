@@ -1,4 +1,5 @@
 ES.42_ParolaInvertita
+**Versione italiana**
 
 Descrizione:
 
@@ -73,3 +74,78 @@ Ambiente di sviluppo:
 Categoria:
 
 Esercitazione
+
+---
+
+## English version
+
+# ES.42_ParolaInvertita
+
+**Description:**
+
+Displays a word in the reverse order of its input.
+
+**Program operation:**
+
+Calculates the word length and copies its characters into a second array, starting from the last position and moving to the first. It then adds the string terminator.
+
+**User input:**
+
+A word of up to 19 characters.
+
+**Program output:**
+
+The original word and the word with its characters reversed.
+
+**Programming concepts applied:**
+
+Strings, character arrays, `strlen`, indices, `for` loop and `\0` terminator.
+
+**Files in this folder:**
+
+- ES.42_ParolaInvertita.c: C source code.
+- ES.42_ParolaInvertita.exe: Windows executable.
+
+**Compilation:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+Compile using the file name:
+
+```
+gcc -Wall -Wextra -std=c11 ES.42_ParolaInvertita.c -o ES.42_ParolaInvertita.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+Compile using a variable:
+
+```
+name="ES.42_ParolaInvertita"
+gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
+```
+
+**Execution:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+```
+./ES.42_ParolaInvertita.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+```
+./"$name.exe"
+```
+
+**Development environment:**
+
+- Visual Studio Code
+- GCC through MSYS2 UCRT64
+- C11 standard
+- Windows
+
+**Category:**
+
+Exercise

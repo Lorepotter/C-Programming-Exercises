@@ -1,4 +1,5 @@
 ES.63_Elaborato_Tris
+**Versione italiana**
 
 Descrizione:
 
@@ -73,3 +74,78 @@ Ambiente di sviluppo:
 Categoria:
 
 Esercitazione
+
+---
+
+## English version
+
+# ES.63_Elaborato_Tris
+
+**Description:**
+
+Implements a two-player tic-tac-toe game on a 3×3 grid.
+
+**Program operation:**
+
+Initializes an empty grid and alternates turns between players X and O. On each turn it reads a row and column, checks that the position is valid and empty, updates the grid and checks for a win or a draw.
+
+**User input:**
+
+On each turn, the current player enters the row and column of the desired cell.
+
+**Program output:**
+
+The updated grid after each move and a message announcing the winner or a draw.
+
+**Programming concepts applied:**
+
+Character matrices, functions, loops, conditions, index validation, turn alternation and checking rows, columns and diagonals.
+
+**Files in this folder:**
+
+- ES.63_Elaborato_Tris.c: C source code.
+- ES.63_Elaborato_Tris.exe: Windows executable.
+
+**Compilation:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+Compile using the file name:
+
+```
+gcc -Wall -Wextra -std=c11 ES.63_Elaborato_Tris.c -o ES.63_Elaborato_Tris.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+Compile using a variable:
+
+```
+name="ES.63_Elaborato_Tris"
+gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
+```
+
+**Execution:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+```
+./ES.63_Elaborato_Tris.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+```
+./"$name.exe"
+```
+
+**Development environment:**
+
+- Visual Studio Code
+- GCC through MSYS2 UCRT64
+- C11 standard
+- Windows
+
+**Category:**
+
+Exercise

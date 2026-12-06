@@ -1,4 +1,5 @@
-﻿Elementi di Informatica e Programmazione – Linguaggio C
+Elementi di Informatica e Programmazione – Linguaggio C
+**Versione italiana**
 
 Raccolta di esercizi e approfondimenti realizzati in linguaggio C nell'ambito del percorso universitario di Ingegneria delle Tecnologie per l'Impresa Digitale presso l'Università degli Studi di Brescia.
 
@@ -60,7 +61,7 @@ Per accedere alla cartella di lavoro da MSYS2 è necessario utilizzare il comand
 cd "/c/PERCORSO/DELLA/CARTELLA/Programmazione in C"
 
 Per compilare un singolo programma, eseguire i seguenti comandi:
-nome="ES.1_AnalisiInput"
+nome="ES.01_AnalisiInput"
 gcc -Wall -Wextra -std=c11 "$nome.c" -o "$nome.exe"
 
 Dove:
@@ -76,7 +77,7 @@ Compilazione tramite terminale PowerShell di Visual Studio Code:
 In alternativa, è possibile compilare un programma direttamente dal terminale PowerShell integrato in Visual Studio Code, utilizzando il percorso completo dell'eseguibile GCC installato tramite MSYS2.
 
 Dopo essersi posizionati nella cartella contenente il file sorgente, eseguire i seguenti comandi:
-$nome = "ES.1_AnalisiInput"
+$nome = "ES.01_AnalisiInput"
 & "C:\msys64\ucrt64\bin\gcc.exe" -Wall -Wextra -std=c11 ".\$nome.c" -o ".\$nome.exe"
 
 La variabile $nome identifica il nome del file sorgente senza estensione. L'operatore & consente a PowerShell di avviare GCC specificando il percorso completo del compilatore.
@@ -89,7 +90,7 @@ I programmi compilati possono essere eseguiti direttamente dal terminale MSYS2 U
 ./"$nome.exe"
 
 In alternativa, gli eseguibili possono essere avviati dal terminale integrato di Visual Studio Code, utilizzando PowerShell e posizionandosi nella cartella contenente il programma dove viene eseguito il comando:
-./ES.1_AnalisiInput.exe
+./ES.01_AnalisiInput.exe
 
 La compilazione e l'esecuzione sono quindi due operazioni distinte: il file .c viene compilato mediante GCC, mentre il file .exe generato può essere successivamente eseguito dal terminale.
 
@@ -102,15 +103,15 @@ Ogni cartella contiene:
 •	Un README dedicato con la descrizione dell'esercizio.
 
 Esercizio	                                        Categoria
-ES.1_AnalisiInput                                       Esercitazione
-ES.2_TrovaMassimo                                       Esercitazione
-ES.3_ParteInteraFrazionaria                             Esercitazione
-ES.4_QuozienteResto                                     Esercitazione
-ES.5_VerificaBisestile                                  Esercitazione
-ES.6_ClassificazioneCarattere                           Esercitazione
-ES.7_CifraBinaria                                       Esercitazione
-ES.8_PotenzaDue                                         Esercitazione
-ES.9_ContaCifre                                         Esercitazione
+ES.01_AnalisiInput                                       Esercitazione
+ES.02_TrovaMassimo                                       Esercitazione
+ES.03_ParteInteraFrazionaria                             Esercitazione
+ES.04_QuozienteResto                                     Esercitazione
+ES.05_VerificaBisestile                                  Esercitazione
+ES.06_ClassificazioneCarattere                           Esercitazione
+ES.07_CifraBinaria                                       Esercitazione
+ES.08_PotenzaDue                                         Esercitazione
+ES.09_ContaCifre                                         Esercitazione
 ES.10_NumeroMinimo                                      Esercitazione
 ES.11_NumeroInvertito                                   Esercitazione
 ES.12_QuozientePerSomme                                 Esercitazione
@@ -181,3 +182,191 @@ I programmi sono stati compilati utilizzando GCC nell'ambiente MSYS2 UCRT64, spe
 Gli eseguibili .exe sono destinati all'ambiente Windows e sono forniti insieme ai rispettivi sorgenti per consentire la consultazione e l'esecuzione dei programmi senza dover necessariamente effettuare una nuova compilazione.
 
 Il codice sorgente .c rappresenta il riferimento principale per lo studio, la consultazione e la ricompilazione dei programmi.
+
+---
+
+# English version
+
+# Elements of Computer Science and Programming – C Language
+
+A collection of exercises and further studies written in the C programming language as part of the university degree programme in Digital Business Technologies Engineering at the University of Brescia.
+
+The repository documents the learning process and the application of the main concepts of procedural programming through exercises, programming activities and further studies of increasing complexity.
+
+## Course information
+
+- **University:** University of Brescia (UniBS)
+- **Degree programme:** Digital Business Technologies Engineering
+- **Course:** Elements of Computer Science and Programming
+- **Academic year:** 2023/2024
+- **Period:** First year – First semester
+
+## Overview
+
+The repository contains 70 C programs developed during the university learning process and subsequently expanded with additional activities. The exercises cover problems of increasing difficulty and apply the main constructs of the C language, from basic operations to data structures, string handling, pointers and more complex problems.
+
+The collection includes course exercises, programming exercises and personal further studies developed to consolidate and extend the skills acquired.
+
+## Technologies and tools
+
+| Technology / tool | Use |
+|---|---|
+| C language | Program development |
+| ISO C11 standard | Language standard used for compilation |
+| GCC | C compiler |
+| MSYS2 UCRT64 | Environment for installing and using GCC |
+| Visual Studio Code | Development environment and source-code editor |
+| Windows | Operating system |
+
+## Development environment and compilation
+
+### 1. Program development
+
+The programs were written and developed using Visual Studio Code, which was used to create, edit and manage `.c` source files.
+
+### 2. Installing the GCC compiler
+
+GCC (GNU Compiler Collection) was used to compile the programs and was installed through the MSYS2 UCRT64 environment.
+
+Installation steps:
+
+1. Download and install MSYS2.
+2. Open the MSYS2 UCRT64 terminal.
+3. Install GCC and its required dependencies using the package manager `pacman`:
+
+```bash
+pacman -S --needed mingw-w64-ucrt-x86_64-gcc
+```
+
+### 3. Compiling the programs
+
+The source files can be compiled in either the MSYS2 UCRT64 terminal or the PowerShell terminal integrated into Visual Studio Code.
+
+**Compilation using MSYS2 UCRT64:**
+
+To access the working folder from MSYS2, use:
+
+```bash
+cd "/c/PATH/TO/THE/FOLDER/Esercizi-C-GitHub"
+```
+
+To compile one program, run:
+
+```bash
+name="ES.01_AnalisiInput"
+gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
+```
+
+Where `gcc` invokes the compiler, `-Wall` and `-Wextra` enable compiler warnings, `-std=c11` selects the C11 standard, `"$name.c"` identifies the source file and `-o "$name.exe"` specifies the output executable.
+
+**Compilation using the Visual Studio Code PowerShell terminal:**
+
+After moving to the folder containing the source file, run:
+
+```powershell
+$name = "ES.01_AnalisiInput"
+& "C:\msys64\ucrt64\bin\gcc.exe" -Wall -Wextra -std=c11 ".\$name.c" -o ".\$name.exe"
+```
+
+The `$name` variable identifies the source file without its extension. The `&` operator allows PowerShell to launch GCC using the compiler's full path. Compilation creates the corresponding `.exe` file.
+
+### 4. Running the programs
+
+In MSYS2 UCRT64, run the executable with:
+
+```bash
+./"$name.exe"
+```
+
+In the Visual Studio Code PowerShell terminal, run the executable from its folder, for example:
+
+```powershell
+./ES.01_AnalisiInput.exe
+```
+
+Compilation and execution are separate operations: GCC compiles the `.c` source file, while the generated `.exe` file is subsequently run from the terminal.
+
+## Exercise list
+
+The collection is organized into separate folders, one for each exercise. Each folder contains the C source file, the Windows executable and a dedicated README describing the exercise.
+
+| Exercise | Category |
+|---|---|
+| `ES.01_AnalisiInput` | Exercise |
+| `ES.02_TrovaMassimo` | Exercise |
+| `ES.03_ParteInteraFrazionaria` | Exercise |
+| `ES.04_QuozienteResto` | Exercise |
+| `ES.05_VerificaBisestile` | Exercise |
+| `ES.06_ClassificazioneCarattere` | Exercise |
+| `ES.07_CifraBinaria` | Exercise |
+| `ES.08_PotenzaDue` | Exercise |
+| `ES.09_ContaCifre` | Exercise |
+| `ES.10_NumeroMinimo` | Exercise |
+| `ES.11_NumeroInvertito` | Exercise |
+| `ES.12_QuozientePerSomme` | Exercise |
+| `ES.13_VerificaParita` | Exercise |
+| `ES.14_CalcoloFattoriale` | Exercise |
+| `ES.15_TrovaDivisori` | Exercise |
+| `ES.16_CalcoloMCM` | Exercise |
+| `ES.17_SommaDoppi` | Exercise |
+| `ES.18_CinqueDivisioniIntere` | Exercise |
+| `ES.19_StampaNumeriProgressiva` | Exercise |
+| `ES.20_RicercaMultiplo` | Exercise |
+| `ES.21_SommaDieciNumeri` | Exercise |
+| `ES.22_ContaDivisori` | Exercise |
+| `ES.23_VerificaSePrimo` | Exercise |
+| `ES.24_StampaSequenzaInversa` | Exercise |
+| `ES.25_TrovaMassimoVettore` | Exercise |
+| `ES.26_RicercaNumeriPrimi` | Exercise |
+| `ES.27_FrequenzaCifreNumero` | Exercise |
+| `ES.28_ContaDivisoriCinqueNumeri` | Exercise |
+| `ES.29_DivisioniMultiple` | Exercise |
+| `ES.30_TrasposizioneMatrice` | Exercise |
+| `ES.31_CalcoloMCD` | Exercise |
+| `ES.32_FrazioniMinimiTermini` | Exercise |
+| `ES.33_RicercaColonnaMassima` | Exercise |
+| `ES.34_SommaRighe` | Exercise |
+| `ES.35_MediaColonne` | Exercise |
+| `ES.36_DaBinarioADecimale` | Exercise |
+| `ES.37_DaBinarioADecimalePotenza2` | Exercise |
+| `ES.38_ProdottoScalareMatriceVettore` | Exercise |
+| `ES.39_RicercaCarattere` | Exercise |
+| `ES.40_InvertiMaiuscoleMinuscole` | Exercise |
+| `ES.41_AnagrammaCasuale` | Exercise |
+| `ES.42_ParolaInvertita` | Exercise |
+| `ES.43_OccorrenzaLettereAlfabeto` | Exercise |
+| `ES.44_ConfrontoParole` | Exercise |
+| `ES.45_ConfrontoSequenzaParole` | Exercise |
+| `ES.46_CalcoloMediaDueNumeri` | Exercise |
+| `ES.47_RicercaNumeriPrimiInferioreSuperiore` | Exercise |
+| `ES.48_MassimoNumeroDivisori` | Exercise |
+| `ES.49_RiduzioneFrazioniAiMinimiTermini` | Exercise |
+| `ES.50_RicercaMassimoVettore` | Exercise |
+| `ES.51_RicercaMassimoMatrice` | Exercise |
+| `ES.52_RicercaNumeriPrimiInferioreSuperiorePuntatori` | Exercise |
+| `ES.53_DivisionePerSommePuntatori` | Exercise |
+| `ES.54_SommaRigheMatrice` | Exercise |
+| `ES.55_SommaRigheMatricePositiviNegativi` | Exercise |
+| `ES.56_GenerazioneVettoreOrdinato` | Exercise |
+| `ES.57_GestioneVettoreOrdinato` | Exercise |
+| `ES.58_InserimentoCognomi` | Exercise |
+| `ES.59_GestioneElencoCognomi` | Exercise |
+| `ES.60_TrasformazioneGeometrica` | Exercise |
+| `ES.61_CalcoloPerimetroTriangolo` | Exercise |
+| `ES.62_OrarioPrecedenteSuccessivo` | Exercise |
+| `ES.63_Elaborato_Tris` | Exercise |
+| `ES.64_PariDispariDa100` | Programming exercise |
+| `ES.65_Generazione5NumeriNegativi` | Programming exercise |
+| `ES.66_InversioneFraseMaiuscoleMinuscole` | Programming exercise |
+| `ES.67_ConfrontoSommePariDispariRiga` | Programming exercise |
+| `ES.68_ConfrontoOreIntervallo` | Programming exercise |
+| `ES.69_GestioneTemperatureGiornaliere` | Personal further study |
+| `ES.70_GestioneCatenaCinema` | Personal further study |
+
+## Compilation notes
+
+The programs were compiled with GCC in the MSYS2 UCRT64 environment, using the ISO C11 standard and enabling compiler warnings.
+
+The `.exe` files are intended for Windows and are provided alongside their corresponding source files so that the programs can be reviewed and run without recompilation.
+
+The `.c` source code is the primary reference for studying, reviewing and recompiling the programs.

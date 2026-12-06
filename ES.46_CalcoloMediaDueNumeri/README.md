@@ -1,4 +1,5 @@
 ES.46_CalcoloMediaDueNumeri
+**Versione italiana**
 
 Descrizione:
 
@@ -73,3 +74,78 @@ Ambiente di sviluppo:
 Categoria:
 
 Esercitazione
+
+---
+
+## English version
+
+# ES.46_CalcoloMediaDueNumeri
+
+**Description:**
+
+Calculates the arithmetic mean of two real numbers and determines its sign.
+
+**Program operation:**
+
+Passes the two values to a function that adds them and divides the result by two. The program then checks whether the mean is positive, negative or zero.
+
+**User input:**
+
+Two real numbers.
+
+**Program output:**
+
+The arithmetic mean to two decimal places and a message indicating its sign.
+
+**Programming concepts applied:**
+
+Functions, parameters, return value, `float` type, arithmetic operations and conditions.
+
+**Files in this folder:**
+
+- ES.46_CalcoloMediaDueNumeri.c: C source code.
+- ES.46_CalcoloMediaDueNumeri.exe: Windows executable.
+
+**Compilation:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+Compile using the file name:
+
+```
+gcc -Wall -Wextra -std=c11 ES.46_CalcoloMediaDueNumeri.c -o ES.46_CalcoloMediaDueNumeri.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+Compile using a variable:
+
+```
+name="ES.46_CalcoloMediaDueNumeri"
+gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
+```
+
+**Execution:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+```
+./ES.46_CalcoloMediaDueNumeri.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+```
+./"$name.exe"
+```
+
+**Development environment:**
+
+- Visual Studio Code
+- GCC through MSYS2 UCRT64
+- C11 standard
+- Windows
+
+**Category:**
+
+Exercise

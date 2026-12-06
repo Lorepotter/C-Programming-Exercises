@@ -1,4 +1,5 @@
 ES.66_InversioneFraseMaiuscoleMinuscole
+**Versione italiana**
 
 Descrizione:
 
@@ -73,3 +74,78 @@ Ambiente di sviluppo:
 Categoria:
 
 Esercizio di programmazione
+
+---
+
+## English version
+
+# ES.66_InversioneFraseMaiuscoleMinuscole
+
+**Description:**
+
+Swaps uppercase and lowercase letters in a sentence.
+
+**Program operation:**
+
+Reads a sentence, calculates its length and calls a function for each character. The function converts lowercase letters to uppercase and vice versa, leaving spaces and other symbols unchanged.
+
+**User input:**
+
+A text sentence.
+
+**Program output:**
+
+The resulting sentence with uppercase and lowercase letters swapped.
+
+**Programming concepts applied:**
+
+Strings, character arrays, custom function, `strlen`, `for` loop, conditions and character manipulation.
+
+**Files in this folder:**
+
+- ES.66_InversioneFraseMaiuscoleMinuscole.c: C source code.
+- ES.66_InversioneFraseMaiuscoleMinuscole.exe: Windows executable.
+
+**Compilation:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+Compile using the file name:
+
+```
+gcc -Wall -Wextra -std=c11 ES.66_InversioneFraseMaiuscoleMinuscole.c -o ES.66_InversioneFraseMaiuscoleMinuscole.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+Compile using a variable:
+
+```
+name="ES.66_InversioneFraseMaiuscoleMinuscole"
+gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
+```
+
+**Execution:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+```
+./ES.66_InversioneFraseMaiuscoleMinuscole.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+```
+./"$name.exe"
+```
+
+**Development environment:**
+
+- Visual Studio Code
+- GCC through MSYS2 UCRT64
+- C11 standard
+- Windows
+
+**Category:**
+
+Programming exercise

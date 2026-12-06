@@ -1,4 +1,5 @@
 ES.16_CalcoloMCM
+**Versione italiana**
 
 Descrizione:
 
@@ -73,3 +74,78 @@ Ambiente di sviluppo:
 Categoria:
 
 Esercitazione
+
+---
+
+## English version
+
+# ES.16_CalcoloMCM
+
+**Description:**
+
+Calculates the least common multiple of two positive integers.
+
+**Program operation:**
+
+Finds the larger number and checks candidate values in descending order, testing divisibility by both numbers and retaining the least common multiple found.
+
+**User input:**
+
+Two positive integers.
+
+**Program output:**
+
+The least common multiple, or an error message if either value is not positive.
+
+**Programming concepts applied:**
+
+`for` loop, modulo operator, conditions, comparisons and search for common multiples.
+
+**Files in this folder:**
+
+- ES.16_CalcoloMCM.c: C source code.
+- ES.16_CalcoloMCM.exe: Windows executable.
+
+**Compilation:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+Compile using the file name:
+
+```
+gcc -Wall -Wextra -std=c11 ES.16_CalcoloMCM.c -o ES.16_CalcoloMCM.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+Compile using a variable:
+
+```
+name="ES.16_CalcoloMCM"
+gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
+```
+
+**Execution:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+```
+./ES.16_CalcoloMCM.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+```
+./"$name.exe"
+```
+
+**Development environment:**
+
+- Visual Studio Code
+- GCC through MSYS2 UCRT64
+- C11 standard
+- Windows
+
+**Category:**
+
+Exercise

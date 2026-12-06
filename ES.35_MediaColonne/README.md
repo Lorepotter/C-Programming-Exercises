@@ -1,4 +1,5 @@
 ES.35_MediaColonne
+**Versione italiana**
 
 Descrizione:
 
@@ -73,3 +74,78 @@ Ambiente di sviluppo:
 Categoria:
 
 Esercitazione
+
+---
+
+## English version
+
+# ES.35_MediaColonne
+
+**Description:**
+
+Calculates the average of the positive values in each matrix column.
+
+**Program operation:**
+
+Generates a 5×12 matrix with random values from -20 to 80. For each column, it sums only positive elements, counts them and divides the sum by the count to obtain the average.
+
+**User input:**
+
+No input required: matrix elements are generated randomly.
+
+**Program output:**
+
+For each column, the average of its positive values and the number of values considered.
+
+**Programming concepts applied:**
+
+Matrices, nested loops, conditions, accumulators, counters and arithmetic mean.
+
+**Files in this folder:**
+
+- ES.35_MediaColonne.c: C source code.
+- ES.35_MediaColonne.exe: Windows executable.
+
+**Compilation:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+Compile using the file name:
+
+```
+gcc -Wall -Wextra -std=c11 ES.35_MediaColonne.c -o ES.35_MediaColonne.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+Compile using a variable:
+
+```
+name="ES.35_MediaColonne"
+gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
+```
+
+**Execution:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+```
+./ES.35_MediaColonne.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+```
+./"$name.exe"
+```
+
+**Development environment:**
+
+- Visual Studio Code
+- GCC through MSYS2 UCRT64
+- C11 standard
+- Windows
+
+**Category:**
+
+Exercise

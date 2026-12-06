@@ -1,4 +1,5 @@
 ES.64_PariDispariDa100
+**Versione italiana**
 
 Descrizione:
 
@@ -73,3 +74,78 @@ Ambiente di sviluppo:
 Categoria:
 
 Esercizio di programmazione
+
+---
+
+## English version
+
+# ES.64_PariDispariDa100
+
+**Description:**
+
+Examines an integer in relation to 0 and 100 and, if it does not exceed 100, displays the parity of the integers from 100 down to the entered value.
+
+**Program operation:**
+
+Classifies the value as positive and below 100, above 100, negative or zero. If it is above 100 the program stops; otherwise it counts down from 100 to the entered value and reports whether each number is even or odd.
+
+**User input:**
+
+One integer.
+
+**Program output:**
+
+The number classification and, when processing continues, the parity of each integer from 100 down to the entered value.
+
+**Programming concepts applied:**
+
+`if-else` conditions, relational and modulo operators, descending `for` loop and `return` statement.
+
+**Files in this folder:**
+
+- ES.64_PariDispariDa100.c: C source code.
+- ES.64_PariDispariDa100.exe: Windows executable.
+
+**Compilation:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+Compile using the file name:
+
+```
+gcc -Wall -Wextra -std=c11 ES.64_PariDispariDa100.c -o ES.64_PariDispariDa100.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+Compile using a variable:
+
+```
+name="ES.64_PariDispariDa100"
+gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
+```
+
+**Execution:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+```
+./ES.64_PariDispariDa100.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+```
+./"$name.exe"
+```
+
+**Development environment:**
+
+- Visual Studio Code
+- GCC through MSYS2 UCRT64
+- C11 standard
+- Windows
+
+**Category:**
+
+Programming exercise

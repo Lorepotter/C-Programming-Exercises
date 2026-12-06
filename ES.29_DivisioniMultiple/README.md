@@ -1,4 +1,5 @@
 ES.29_DivisioniMultiple
+**Versione italiana**
 
 Descrizione:
 
@@ -73,3 +74,78 @@ Ambiente di sviluppo:
 Categoria:
 
 Esercitazione
+
+---
+
+## English version
+
+# ES.29_DivisioniMultiple
+
+**Description:**
+
+Performs five integer divisions using five pairs of values entered by the user.
+
+**Program operation:**
+
+Stores numerators and denominators in two separate arrays. It calculates quotient and remainder for each pair, requesting the denominator again if it is zero.
+
+**User input:**
+
+Five pairs of integers; each denominator must be non-zero.
+
+**Program output:**
+
+The results of the five divisions, including integer quotient and remainder.
+
+**Programming concepts applied:**
+
+Parallel arrays, `for` loops, `/` and `%` operators, validation and conditions.
+
+**Files in this folder:**
+
+- ES.29_DivisioniMultiple.c: C source code.
+- ES.29_DivisioniMultiple.exe: Windows executable.
+
+**Compilation:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+Compile using the file name:
+
+```
+gcc -Wall -Wextra -std=c11 ES.29_DivisioniMultiple.c -o ES.29_DivisioniMultiple.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+Compile using a variable:
+
+```
+name="ES.29_DivisioniMultiple"
+gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
+```
+
+**Execution:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+```
+./ES.29_DivisioniMultiple.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+```
+./"$name.exe"
+```
+
+**Development environment:**
+
+- Visual Studio Code
+- GCC through MSYS2 UCRT64
+- C11 standard
+- Windows
+
+**Category:**
+
+Exercise

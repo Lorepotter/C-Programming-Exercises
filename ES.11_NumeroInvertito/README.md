@@ -1,4 +1,5 @@
 ES.11_NumeroInvertito
+**Versione italiana**
 
 Descrizione:
 
@@ -73,3 +74,78 @@ Ambiente di sviluppo:
 Categoria:
 
 Esercitazione
+
+---
+
+## English version
+
+# ES.11_NumeroInvertito
+
+**Description:**
+
+Reverses the digits of a positive integer and compares the result with the original number.
+
+**Program operation:**
+
+Extracts the last digit with modulo 10, reduces the number using integer division by 10 and progressively builds the reversed number. It then compares the two values.
+
+**User input:**
+
+One integer.
+
+**Program output:**
+
+The original number, the number with reversed digits and the comparison result.
+
+**Programming concepts applied:**
+
+`while` loop, `/` and `%` operators, number construction, comparisons and conditions.
+
+**Files in this folder:**
+
+- ES.11_NumeroInvertito.c: C source code.
+- ES.11_NumeroInvertito.exe: Windows executable.
+
+**Compilation:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+Compile using the file name:
+
+```
+gcc -Wall -Wextra -std=c11 ES.11_NumeroInvertito.c -o ES.11_NumeroInvertito.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+Compile using a variable:
+
+```
+name="ES.11_NumeroInvertito"
+gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
+```
+
+**Execution:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+```
+./ES.11_NumeroInvertito.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+```
+./"$name.exe"
+```
+
+**Development environment:**
+
+- Visual Studio Code
+- GCC through MSYS2 UCRT64
+- C11 standard
+- Windows
+
+**Category:**
+
+Exercise

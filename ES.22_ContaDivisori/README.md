@@ -1,4 +1,5 @@
 ES.22_ContaDivisori
+**Versione italiana**
 
 Descrizione:
 
@@ -73,3 +74,78 @@ Ambiente di sviluppo:
 Categoria:
 
 Esercitazione
+
+---
+
+## English version
+
+# ES.22_ContaDivisori
+
+**Description:**
+
+Counts the divisors of each of five entered integers.
+
+**Program operation:**
+
+For each value, tests all possible divisors from 1 to the number itself and increments a counter when the remainder is zero. Non-positive values are reported as invalid.
+
+**User input:**
+
+Five integers, all of which must be positive.
+
+**Program output:**
+
+The total number of divisors for each valid number, or an error message for invalid input.
+
+**Programming concepts applied:**
+
+Nested `for` loops, modulo operator, counters and conditions.
+
+**Files in this folder:**
+
+- ES.22_ContaDivisori.c: C source code.
+- ES.22_ContaDivisori.exe: Windows executable.
+
+**Compilation:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+Compile using the file name:
+
+```
+gcc -Wall -Wextra -std=c11 ES.22_ContaDivisori.c -o ES.22_ContaDivisori.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+Compile using a variable:
+
+```
+name="ES.22_ContaDivisori"
+gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
+```
+
+**Execution:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+```
+./ES.22_ContaDivisori.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+```
+./"$name.exe"
+```
+
+**Development environment:**
+
+- Visual Studio Code
+- GCC through MSYS2 UCRT64
+- C11 standard
+- Windows
+
+**Category:**
+
+Exercise

@@ -1,4 +1,5 @@
 ES.62_OrarioPrecedenteSuccessivo
+**Versione italiana**
 
 Descrizione:
 
@@ -73,3 +74,78 @@ Ambiente di sviluppo:
 Categoria:
 
 Esercitazione
+
+---
+
+## English version
+
+# ES.62_OrarioPrecedenteSuccessivo
+
+**Description:**
+
+Generates ten random times and finds the closest preceding and following times relative to a reference time.
+
+**Program operation:**
+
+Represents each time using hours and minutes. It generates ten times, reads and validates the reference time, then searches the array for the closest earlier and later values.
+
+**User input:**
+
+A reference time entered separately as hours and minutes, between 00:00 and 23:59.
+
+**Program output:**
+
+The generated random times and the closest preceding and following times, if available.
+
+**Programming concepts applied:**
+
+`struct` structures, arrays of structures, functions, pointers for returning results, time comparisons and differences in minutes.
+
+**Files in this folder:**
+
+- ES.62_OrarioPrecedenteSuccessivo.c: C source code.
+- ES.62_OrarioPrecedenteSuccessivo.exe: Windows executable.
+
+**Compilation:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+Compile using the file name:
+
+```
+gcc -Wall -Wextra -std=c11 ES.62_OrarioPrecedenteSuccessivo.c -o ES.62_OrarioPrecedenteSuccessivo.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+Compile using a variable:
+
+```
+name="ES.62_OrarioPrecedenteSuccessivo"
+gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
+```
+
+**Execution:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+```
+./ES.62_OrarioPrecedenteSuccessivo.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+```
+./"$name.exe"
+```
+
+**Development environment:**
+
+- Visual Studio Code
+- GCC through MSYS2 UCRT64
+- C11 standard
+- Windows
+
+**Category:**
+
+Exercise

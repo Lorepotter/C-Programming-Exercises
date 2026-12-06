@@ -1,4 +1,5 @@
 ES.26_RicercaNumeriPrimi
+**Versione italiana**
 
 Descrizione:
 
@@ -73,3 +74,78 @@ Ambiente di sviluppo:
 Categoria:
 
 Esercitazione
+
+---
+
+## English version
+
+# ES.26_RicercaNumeriPrimi
+
+**Description:**
+
+Generates and displays all prime numbers from 2 up to a user-selected limit.
+
+**Program operation:**
+
+Checks that the limit is between 2 and 1000. It examines numbers in ascending order and tests divisibility using prime numbers already found and stored in an array.
+
+**User input:**
+
+One integer upper limit between 2 and 1000.
+
+**Program output:**
+
+The list of prime numbers up to the limit and the total number found, or an error message.
+
+**Programming concepts applied:**
+
+Arrays, nested loops, modulo operator, divisor search, conditions and input validation.
+
+**Files in this folder:**
+
+- ES.26_RicercaNumeriPrimi.c: C source code.
+- ES.26_RicercaNumeriPrimi.exe: Windows executable.
+
+**Compilation:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+Compile using the file name:
+
+```
+gcc -Wall -Wextra -std=c11 ES.26_RicercaNumeriPrimi.c -o ES.26_RicercaNumeriPrimi.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+Compile using a variable:
+
+```
+name="ES.26_RicercaNumeriPrimi"
+gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
+```
+
+**Execution:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+```
+./ES.26_RicercaNumeriPrimi.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+```
+./"$name.exe"
+```
+
+**Development environment:**
+
+- Visual Studio Code
+- GCC through MSYS2 UCRT64
+- C11 standard
+- Windows
+
+**Category:**
+
+Exercise

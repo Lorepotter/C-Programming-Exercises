@@ -1,4 +1,5 @@
 ES.36_DaBinarioADecimale
+**Versione italiana**
 
 Descrizione:
 
@@ -73,3 +74,78 @@ Ambiente di sviluppo:
 Categoria:
 
 Esercitazione
+
+---
+
+## English version
+
+# ES.36_DaBinarioADecimale
+
+**Description:**
+
+Generates a binary matrix and converts the binary number represented by each row to decimal.
+
+**Program operation:**
+
+Creates a 10×5 matrix containing 0s and 1s. For each row, it reads the bits from left to right and updates the decimal value by multiplying the partial result by 2 and adding the next bit.
+
+**User input:**
+
+No input required: matrix bits are generated randomly.
+
+**Program output:**
+
+The binary matrix and, for each row, its bit sequence and corresponding decimal value.
+
+**Programming concepts applied:**
+
+Matrices, random generation, nested loops, base conversion and accumulator.
+
+**Files in this folder:**
+
+- ES.36_DaBinarioADecimale.c: C source code.
+- ES.36_DaBinarioADecimale.exe: Windows executable.
+
+**Compilation:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+Compile using the file name:
+
+```
+gcc -Wall -Wextra -std=c11 ES.36_DaBinarioADecimale.c -o ES.36_DaBinarioADecimale.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+Compile using a variable:
+
+```
+name="ES.36_DaBinarioADecimale"
+gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
+```
+
+**Execution:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+```
+./ES.36_DaBinarioADecimale.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+```
+./"$name.exe"
+```
+
+**Development environment:**
+
+- Visual Studio Code
+- GCC through MSYS2 UCRT64
+- C11 standard
+- Windows
+
+**Category:**
+
+Exercise

@@ -1,4 +1,5 @@
-ES.4_QuozienteResto
+ES.04_QuozienteResto
+**Versione italiana**
 
 Descrizione:
 
@@ -22,8 +23,8 @@ Variabili intere, operatori `/` e `%`, condizione `if-else` e controllo della di
 
 File presenti nella cartella:
 
-- ES.4_QuozienteResto.c: codice sorgente in linguaggio C.
-- ES.4_QuozienteResto.exe: programma eseguibile per Windows.
+- ES.04_QuozienteResto.c: codice sorgente in linguaggio C.
+- ES.04_QuozienteResto.exe: programma eseguibile per Windows.
 
 Compilazione:
 
@@ -32,7 +33,7 @@ Compilazione:
 Comando con il nome del file:
 
 ```
-gcc -Wall -Wextra -std=c11 ES.4_QuozienteResto.c -o ES.4_QuozienteResto.exe
+gcc -Wall -Wextra -std=c11 ES.04_QuozienteResto.c -o ES.04_QuozienteResto.exe
 ```
 
 **Da terminale MSYS2 UCRT64:**
@@ -40,7 +41,7 @@ gcc -Wall -Wextra -std=c11 ES.4_QuozienteResto.c -o ES.4_QuozienteResto.exe
 Comando con variabile:
 
 ```
-nome="ES.4_QuozienteResto"
+nome="ES.04_QuozienteResto"
 gcc -Wall -Wextra -std=c11 "$nome.c" -o "$nome.exe"
 ```
 
@@ -52,7 +53,7 @@ Esecuzione:
 Comando con il nome del file:
 
 ```
-./ES.4_QuozienteResto.exe
+./ES.04_QuozienteResto.exe
 ```
 
 **Da terminale MSYS2 UCRT64:**
@@ -73,3 +74,78 @@ Ambiente di sviluppo:
 Categoria:
 
 Esercitazione
+
+---
+
+## English version
+
+# ES.04_QuozienteResto
+
+**Description:**
+
+Calculates the integer quotient and remainder of the division of two integers.
+
+**Program operation:**
+
+Reads the numerator and denominator, checks that the denominator is not zero and, if valid, performs integer division and the modulo operation.
+
+**User input:**
+
+One integer numerator and one integer denominator.
+
+**Program output:**
+
+The integer quotient and remainder, or an error message if the denominator is zero.
+
+**Programming concepts applied:**
+
+Integer variables, `/` and `%` operators, `if-else` condition and division-by-zero checking.
+
+**Files in this folder:**
+
+- ES.04_QuozienteResto.c: C source code.
+- ES.04_QuozienteResto.exe: Windows executable.
+
+**Compilation:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+Compile using the file name:
+
+```
+gcc -Wall -Wextra -std=c11 ES.04_QuozienteResto.c -o ES.04_QuozienteResto.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+Compile using a variable:
+
+```
+name="ES.04_QuozienteResto"
+gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
+```
+
+**Execution:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+```
+./ES.04_QuozienteResto.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+```
+./"$name.exe"
+```
+
+**Development environment:**
+
+- Visual Studio Code
+- GCC through MSYS2 UCRT64
+- C11 standard
+- Windows
+
+**Category:**
+
+Exercise

@@ -1,4 +1,5 @@
 ES.44_ConfrontoParole
+**Versione italiana**
 
 Descrizione:
 
@@ -73,3 +74,78 @@ Ambiente di sviluppo:
 Categoria:
 
 Esercitazione
+
+---
+
+## English version
+
+# ES.44_ConfrontoParole
+
+**Description:**
+
+Compares ten words in lexicographical order and identifies the greatest word.
+
+**Program operation:**
+
+Reads ten words. It compares the first nine with the last one using `strcmp` to count how many precede it, then finds the greatest word among all ten.
+
+**User input:**
+
+Ten words, each up to 19 characters long.
+
+**Program output:**
+
+The number of words that come before the last entered word lexicographically and the greatest word in the list.
+
+**Programming concepts applied:**
+
+Two-dimensional character arrays, strings, `strcmp`, `strcpy`, loops and lexicographical comparisons.
+
+**Files in this folder:**
+
+- ES.44_ConfrontoParole.c: C source code.
+- ES.44_ConfrontoParole.exe: Windows executable.
+
+**Compilation:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+Compile using the file name:
+
+```
+gcc -Wall -Wextra -std=c11 ES.44_ConfrontoParole.c -o ES.44_ConfrontoParole.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+Compile using a variable:
+
+```
+name="ES.44_ConfrontoParole"
+gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
+```
+
+**Execution:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+```
+./ES.44_ConfrontoParole.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+```
+./"$name.exe"
+```
+
+**Development environment:**
+
+- Visual Studio Code
+- GCC through MSYS2 UCRT64
+- C11 standard
+- Windows
+
+**Category:**
+
+Exercise

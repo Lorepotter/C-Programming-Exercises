@@ -1,4 +1,5 @@
 ES.57_GestioneVettoreOrdinato
+**Versione italiana**
 
 Descrizione:
 
@@ -73,3 +74,78 @@ Ambiente di sviluppo:
 Categoria:
 
 Esercitazione
+
+---
+
+## English version
+
+# ES.57_GestioneVettoreOrdinato
+
+**Description:**
+
+Manages a sorted array of real numbers by removing a value requested by the user.
+
+**Program operation:**
+
+Generates ten distinct real numbers and inserts them in ascending order. It then reads the value to remove, searches for it and, if found, compacts the array by shifting subsequent elements to the left.
+
+**User input:**
+
+A real number to search for and possibly remove from the array.
+
+**Program output:**
+
+The initial array, the search and removal result, the updated array and the number of remaining elements.
+
+**Programming concepts applied:**
+
+Arrays, functions, sequential search, sorted insertion, deletion, shifting elements and logical-size management.
+
+**Files in this folder:**
+
+- ES.57_GestioneVettoreOrdinato.c: C source code.
+- ES.57_GestioneVettoreOrdinato.exe: Windows executable.
+
+**Compilation:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+Compile using the file name:
+
+```
+gcc -Wall -Wextra -std=c11 ES.57_GestioneVettoreOrdinato.c -o ES.57_GestioneVettoreOrdinato.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+Compile using a variable:
+
+```
+name="ES.57_GestioneVettoreOrdinato"
+gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
+```
+
+**Execution:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+```
+./ES.57_GestioneVettoreOrdinato.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+```
+./"$name.exe"
+```
+
+**Development environment:**
+
+- Visual Studio Code
+- GCC through MSYS2 UCRT64
+- C11 standard
+- Windows
+
+**Category:**
+
+Exercise

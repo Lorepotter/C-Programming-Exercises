@@ -1,4 +1,5 @@
 ES.15_TrovaDivisori
+**Versione italiana**
 
 Descrizione:
 
@@ -73,3 +74,78 @@ Ambiente di sviluppo:
 Categoria:
 
 Esercitazione
+
+---
+
+## English version
+
+# ES.15_TrovaDivisori
+
+**Description:**
+
+Finds and displays all divisors of a positive integer.
+
+**Program operation:**
+
+Checks that the number is positive, then tests every value from 1 to the number itself and prints those that divide it without a remainder.
+
+**User input:**
+
+One positive integer.
+
+**Program output:**
+
+The list of divisors, or an error message if the value is not positive.
+
+**Programming concepts applied:**
+
+`for` loop, modulo operator, conditions and divisor search.
+
+**Files in this folder:**
+
+- ES.15_TrovaDivisori.c: C source code.
+- ES.15_TrovaDivisori.exe: Windows executable.
+
+**Compilation:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+Compile using the file name:
+
+```
+gcc -Wall -Wextra -std=c11 ES.15_TrovaDivisori.c -o ES.15_TrovaDivisori.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+Compile using a variable:
+
+```
+name="ES.15_TrovaDivisori"
+gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
+```
+
+**Execution:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+```
+./ES.15_TrovaDivisori.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+```
+./"$name.exe"
+```
+
+**Development environment:**
+
+- Visual Studio Code
+- GCC through MSYS2 UCRT64
+- C11 standard
+- Windows
+
+**Category:**
+
+Exercise

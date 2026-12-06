@@ -1,4 +1,5 @@
 ES.50_RicercaMassimoVettore
+**Versione italiana**
 
 Descrizione:
 
@@ -73,3 +74,78 @@ Ambiente di sviluppo:
 Categoria:
 
 Esercitazione
+
+---
+
+## English version
+
+# ES.50_RicercaMassimoVettore
+
+**Description:**
+
+Generates an array of ten random integers and finds its maximum value.
+
+**Program operation:**
+
+Initializes the array with random values from 10 to 100. A function scans the elements and returns the maximum; other functions handle initialization and display.
+
+**User input:**
+
+No input required: array elements are generated randomly.
+
+**Program output:**
+
+The generated array and its maximum value.
+
+**Programming concepts applied:**
+
+Arrays, functions, parameters, pointers, `const` qualifier, loops and random generation.
+
+**Files in this folder:**
+
+- ES.50_RicercaMassimoVettore.c: C source code.
+- ES.50_RicercaMassimoVettore.exe: Windows executable.
+
+**Compilation:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+Compile using the file name:
+
+```
+gcc -Wall -Wextra -std=c11 ES.50_RicercaMassimoVettore.c -o ES.50_RicercaMassimoVettore.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+Compile using a variable:
+
+```
+name="ES.50_RicercaMassimoVettore"
+gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
+```
+
+**Execution:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+```
+./ES.50_RicercaMassimoVettore.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+```
+./"$name.exe"
+```
+
+**Development environment:**
+
+- Visual Studio Code
+- GCC through MSYS2 UCRT64
+- C11 standard
+- Windows
+
+**Category:**
+
+Exercise

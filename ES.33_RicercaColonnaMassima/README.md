@@ -1,4 +1,5 @@
 ES.33_RicercaColonnaMassima
+**Versione italiana**
 
 Descrizione:
 
@@ -73,3 +74,78 @@ Ambiente di sviluppo:
 Categoria:
 
 Esercitazione
+
+---
+
+## English version
+
+# ES.33_RicercaColonnaMassima
+
+**Description:**
+
+Generates a matrix and finds the column containing the largest number of positive values.
+
+**Program operation:**
+
+Fills a 3×5 matrix with random numbers from -60 to 60. It counts the positive values in each column, keeps the column with the highest count and prints its elements.
+
+**User input:**
+
+No input required: matrix elements are generated randomly.
+
+**Program output:**
+
+The generated matrix, the column with the most positive values, its count and its elements.
+
+**Programming concepts applied:**
+
+Matrices, nested loops, counting, comparisons, random generation and maximum search.
+
+**Files in this folder:**
+
+- ES.33_RicercaColonnaMassima.c: C source code.
+- ES.33_RicercaColonnaMassima.exe: Windows executable.
+
+**Compilation:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+Compile using the file name:
+
+```
+gcc -Wall -Wextra -std=c11 ES.33_RicercaColonnaMassima.c -o ES.33_RicercaColonnaMassima.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+Compile using a variable:
+
+```
+name="ES.33_RicercaColonnaMassima"
+gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
+```
+
+**Execution:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+```
+./ES.33_RicercaColonnaMassima.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+```
+./"$name.exe"
+```
+
+**Development environment:**
+
+- Visual Studio Code
+- GCC through MSYS2 UCRT64
+- C11 standard
+- Windows
+
+**Category:**
+
+Exercise

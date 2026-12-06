@@ -1,4 +1,5 @@
 ES.55_SommaRigheMatricePositiviNegativi
+**Versione italiana**
 
 Descrizione:
 
@@ -73,3 +74,78 @@ Ambiente di sviluppo:
 Categoria:
 
 Esercitazione
+
+---
+
+## English version
+
+# ES.55_SommaRigheMatricePositiviNegativi
+
+**Description:**
+
+Generates a matrix and separately sums the positive and negative values in each row.
+
+**Program operation:**
+
+Fills a 10×12 matrix with random numbers from -50 to 50. Two functions examine each row and separately add values greater than zero and values less than zero.
+
+**User input:**
+
+No input required: matrix elements are generated randomly.
+
+**Program output:**
+
+The generated matrix and, for each row, the sum of positive values and the sum of negative values.
+
+**Programming concepts applied:**
+
+Matrices, functions, pointer parameters, loops, conditions, accumulators and separation by sign.
+
+**Files in this folder:**
+
+- ES.55_SommaRigheMatricePositiviNegativi.c: C source code.
+- ES.55_SommaRigheMatricePositiviNegativi.exe: Windows executable.
+
+**Compilation:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+Compile using the file name:
+
+```
+gcc -Wall -Wextra -std=c11 ES.55_SommaRigheMatricePositiviNegativi.c -o ES.55_SommaRigheMatricePositiviNegativi.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+Compile using a variable:
+
+```
+name="ES.55_SommaRigheMatricePositiviNegativi"
+gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
+```
+
+**Execution:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+```
+./ES.55_SommaRigheMatricePositiviNegativi.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+```
+./"$name.exe"
+```
+
+**Development environment:**
+
+- Visual Studio Code
+- GCC through MSYS2 UCRT64
+- C11 standard
+- Windows
+
+**Category:**
+
+Exercise

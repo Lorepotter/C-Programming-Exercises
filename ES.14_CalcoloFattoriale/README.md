@@ -1,4 +1,5 @@
 ES.14_CalcoloFattoriale
+**Versione italiana**
 
 Descrizione:
 
@@ -73,3 +74,78 @@ Ambiente di sviluppo:
 Categoria:
 
 Esercitazione
+
+---
+
+## English version
+
+# ES.14_CalcoloFattoriale
+
+**Description:**
+
+Calculates the factorial of an integer.
+
+**Program operation:**
+
+Initializes the product to 1 and progressively multiplies all integers from 2 up to the entered number.
+
+**User input:**
+
+One integer.
+
+**Program output:**
+
+The factorial of the entered number.
+
+**Programming concepts applied:**
+
+`for` loop, accumulator, multiplication and integer variables.
+
+**Files in this folder:**
+
+- ES.14_CalcoloFattoriale.c: C source code.
+- ES.14_CalcoloFattoriale.exe: Windows executable.
+
+**Compilation:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+Compile using the file name:
+
+```
+gcc -Wall -Wextra -std=c11 ES.14_CalcoloFattoriale.c -o ES.14_CalcoloFattoriale.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+Compile using a variable:
+
+```
+name="ES.14_CalcoloFattoriale"
+gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
+```
+
+**Execution:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+```
+./ES.14_CalcoloFattoriale.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+```
+./"$name.exe"
+```
+
+**Development environment:**
+
+- Visual Studio Code
+- GCC through MSYS2 UCRT64
+- C11 standard
+- Windows
+
+**Category:**
+
+Exercise

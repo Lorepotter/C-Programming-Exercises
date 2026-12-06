@@ -1,4 +1,5 @@
 ES.31_CalcoloMCD
+**Versione italiana**
 
 Descrizione:
 
@@ -73,3 +74,78 @@ Ambiente di sviluppo:
 Categoria:
 
 Esercitazione
+
+---
+
+## English version
+
+# ES.31_CalcoloMCD
+
+**Description:**
+
+Calculates the greatest common divisor of two positive integers.
+
+**Program operation:**
+
+After checking that both values are positive, applies the repeated-subtraction algorithm: it subtracts the smaller number from the larger until the two values are equal.
+
+**User input:**
+
+Two positive integers.
+
+**Program output:**
+
+The greatest common divisor, or an error message.
+
+**Programming concepts applied:**
+
+`while` loop, conditions, comparisons, repeated subtraction and the GCD algorithm.
+
+**Files in this folder:**
+
+- ES.31_CalcoloMCD.c: C source code.
+- ES.31_CalcoloMCD.exe: Windows executable.
+
+**Compilation:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+Compile using the file name:
+
+```
+gcc -Wall -Wextra -std=c11 ES.31_CalcoloMCD.c -o ES.31_CalcoloMCD.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+Compile using a variable:
+
+```
+name="ES.31_CalcoloMCD"
+gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
+```
+
+**Execution:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+```
+./ES.31_CalcoloMCD.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+```
+./"$name.exe"
+```
+
+**Development environment:**
+
+- Visual Studio Code
+- GCC through MSYS2 UCRT64
+- C11 standard
+- Windows
+
+**Category:**
+
+Exercise

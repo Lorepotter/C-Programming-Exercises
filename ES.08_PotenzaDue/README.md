@@ -1,4 +1,5 @@
-ES.8_PotenzaDue
+ES.08_PotenzaDue
+**Versione italiana**
 
 Descrizione:
 
@@ -22,8 +23,8 @@ Ciclo `while`, contatore, accumulatore, moltiplicazione e variabili intere.
 
 File presenti nella cartella:
 
-- ES.8_PotenzaDue.c: codice sorgente in linguaggio C.
-- ES.8_PotenzaDue.exe: programma eseguibile per Windows.
+- ES.08_PotenzaDue.c: codice sorgente in linguaggio C.
+- ES.08_PotenzaDue.exe: programma eseguibile per Windows.
 
 Compilazione:
 
@@ -32,7 +33,7 @@ Compilazione:
 Comando con il nome del file:
 
 ```
-gcc -Wall -Wextra -std=c11 ES.8_PotenzaDue.c -o ES.8_PotenzaDue.exe
+gcc -Wall -Wextra -std=c11 ES.08_PotenzaDue.c -o ES.08_PotenzaDue.exe
 ```
 
 **Da terminale MSYS2 UCRT64:**
@@ -40,7 +41,7 @@ gcc -Wall -Wextra -std=c11 ES.8_PotenzaDue.c -o ES.8_PotenzaDue.exe
 Comando con variabile:
 
 ```
-nome="ES.8_PotenzaDue"
+nome="ES.08_PotenzaDue"
 gcc -Wall -Wextra -std=c11 "$nome.c" -o "$nome.exe"
 ```
 
@@ -52,7 +53,7 @@ Esecuzione:
 Comando con il nome del file:
 
 ```
-./ES.8_PotenzaDue.exe
+./ES.08_PotenzaDue.exe
 ```
 
 **Da terminale MSYS2 UCRT64:**
@@ -73,3 +74,78 @@ Ambiente di sviluppo:
 Categoria:
 
 Esercitazione
+
+---
+
+## English version
+
+# ES.08_PotenzaDue
+
+**Description:**
+
+Calculates a power of 2 using the entered exponent.
+
+**Program operation:**
+
+Initializes the result to 1 and repeatedly multiplies it by 2 until the number of iterations specified by the exponent is reached.
+
+**User input:**
+
+One integer exponent.
+
+**Program output:**
+
+The result of raising 2 to the entered exponent.
+
+**Programming concepts applied:**
+
+`while` loop, counter, accumulator, multiplication and integer variables.
+
+**Files in this folder:**
+
+- ES.08_PotenzaDue.c: C source code.
+- ES.08_PotenzaDue.exe: Windows executable.
+
+**Compilation:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+Compile using the file name:
+
+```
+gcc -Wall -Wextra -std=c11 ES.08_PotenzaDue.c -o ES.08_PotenzaDue.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+Compile using a variable:
+
+```
+name="ES.08_PotenzaDue"
+gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
+```
+
+**Execution:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+```
+./ES.08_PotenzaDue.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+```
+./"$name.exe"
+```
+
+**Development environment:**
+
+- Visual Studio Code
+- GCC through MSYS2 UCRT64
+- C11 standard
+- Windows
+
+**Category:**
+
+Exercise

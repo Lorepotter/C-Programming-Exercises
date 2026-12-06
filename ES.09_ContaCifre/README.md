@@ -1,4 +1,5 @@
-ES.9_ContaCifre
+ES.09_ContaCifre
+**Versione italiana**
 
 Descrizione:
 
@@ -22,8 +23,8 @@ Ciclo `do-while`, divisione intera, contatore e operazioni aritmetiche.
 
 File presenti nella cartella:
 
-- ES.9_ContaCifre.c: codice sorgente in linguaggio C.
-- ES.9_ContaCifre.exe: programma eseguibile per Windows.
+- ES.09_ContaCifre.c: codice sorgente in linguaggio C.
+- ES.09_ContaCifre.exe: programma eseguibile per Windows.
 
 Compilazione:
 
@@ -32,7 +33,7 @@ Compilazione:
 Comando con il nome del file:
 
 ```
-gcc -Wall -Wextra -std=c11 ES.9_ContaCifre.c -o ES.9_ContaCifre.exe
+gcc -Wall -Wextra -std=c11 ES.09_ContaCifre.c -o ES.09_ContaCifre.exe
 ```
 
 **Da terminale MSYS2 UCRT64:**
@@ -40,7 +41,7 @@ gcc -Wall -Wextra -std=c11 ES.9_ContaCifre.c -o ES.9_ContaCifre.exe
 Comando con variabile:
 
 ```
-nome="ES.9_ContaCifre"
+nome="ES.09_ContaCifre"
 gcc -Wall -Wextra -std=c11 "$nome.c" -o "$nome.exe"
 ```
 
@@ -52,7 +53,7 @@ Esecuzione:
 Comando con il nome del file:
 
 ```
-./ES.9_ContaCifre.exe
+./ES.09_ContaCifre.exe
 ```
 
 **Da terminale MSYS2 UCRT64:**
@@ -73,3 +74,78 @@ Ambiente di sviluppo:
 Categoria:
 
 Esercitazione
+
+---
+
+## English version
+
+# ES.09_ContaCifre
+
+**Description:**
+
+Counts the number of digits in an integer.
+
+**Program operation:**
+
+Repeatedly divides the number by 10 and increments a counter until the value becomes zero. The `do-while` loop ensures that at least one digit is counted.
+
+**User input:**
+
+One integer.
+
+**Program output:**
+
+The number of digits counted.
+
+**Programming concepts applied:**
+
+`do-while` loop, integer division, counter and arithmetic operations.
+
+**Files in this folder:**
+
+- ES.09_ContaCifre.c: C source code.
+- ES.09_ContaCifre.exe: Windows executable.
+
+**Compilation:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+Compile using the file name:
+
+```
+gcc -Wall -Wextra -std=c11 ES.09_ContaCifre.c -o ES.09_ContaCifre.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+Compile using a variable:
+
+```
+name="ES.09_ContaCifre"
+gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
+```
+
+**Execution:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+```
+./ES.09_ContaCifre.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+```
+./"$name.exe"
+```
+
+**Development environment:**
+
+- Visual Studio Code
+- GCC through MSYS2 UCRT64
+- C11 standard
+- Windows
+
+**Category:**
+
+Exercise

@@ -1,4 +1,5 @@
 ES.68_ConfrontoOreIntervallo
+**Versione italiana**
 
 Descrizione:
 
@@ -73,3 +74,78 @@ Ambiente di sviluppo:
 Categoria:
 
 Esercizio di programmazione
+
+---
+
+## English version
+
+# ES.68_ConfrontoOreIntervallo
+
+**Description:**
+
+Reads ten times and counts how many fall within the interval defined by the first and last entered times.
+
+**Program operation:**
+
+Represents times using hours, minutes and seconds. It validates each value, uses functions to compare two times and determines which of the ten values fall strictly within the interval; it also handles intervals crossing midnight.
+
+**User input:**
+
+Ten times in `hh:mm:ss` format, with hours from 0 to 23 and minutes and seconds from 0 to 59.
+
+**Program output:**
+
+The reference interval, the number of times within it and the list of matching times; a dedicated message is shown if there are none.
+
+**Programming concepts applied:**
+
+`struct` structures, arrays of structures, functions, field comparisons, loops, conditions, input validation and circular-interval handling.
+
+**Files in this folder:**
+
+- ES.68_ConfrontoOreIntervallo.c: C source code.
+- ES.68_ConfrontoOreIntervallo.exe: Windows executable.
+
+**Compilation:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+Compile using the file name:
+
+```
+gcc -Wall -Wextra -std=c11 ES.68_ConfrontoOreIntervallo.c -o ES.68_ConfrontoOreIntervallo.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+Compile using a variable:
+
+```
+name="ES.68_ConfrontoOreIntervallo"
+gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
+```
+
+**Execution:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+```
+./ES.68_ConfrontoOreIntervallo.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+```
+./"$name.exe"
+```
+
+**Development environment:**
+
+- Visual Studio Code
+- GCC through MSYS2 UCRT64
+- C11 standard
+- Windows
+
+**Category:**
+
+Programming exercise

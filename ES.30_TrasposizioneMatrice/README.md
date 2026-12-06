@@ -1,4 +1,5 @@
 ES.30_TrasposizioneMatrice
+**Versione italiana**
 
 Descrizione:
 
@@ -73,3 +74,78 @@ Ambiente di sviluppo:
 Categoria:
 
 Esercitazione
+
+---
+
+## English version
+
+# ES.30_TrasposizioneMatrice
+
+**Description:**
+
+Generates an integer matrix and displays its transpose.
+
+**Program operation:**
+
+Fills a 5×9 matrix with random values from 3 to 8. It displays the original matrix and then swaps the roles of rows and columns when printing the transpose.
+
+**User input:**
+
+No input required: matrix elements are generated randomly.
+
+**Program output:**
+
+The original 5×9 matrix and its 9×5 transpose.
+
+**Programming concepts applied:**
+
+Matrices, row and column indices, nested `for` loops, random generation and element access.
+
+**Files in this folder:**
+
+- ES.30_TrasposizioneMatrice.c: C source code.
+- ES.30_TrasposizioneMatrice.exe: Windows executable.
+
+**Compilation:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+Compile using the file name:
+
+```
+gcc -Wall -Wextra -std=c11 ES.30_TrasposizioneMatrice.c -o ES.30_TrasposizioneMatrice.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+Compile using a variable:
+
+```
+name="ES.30_TrasposizioneMatrice"
+gcc -Wall -Wextra -std=c11 "$name.c" -o "$name.exe"
+```
+
+**Execution:**
+
+**From the Visual Studio Code PowerShell terminal:**
+
+```
+./ES.30_TrasposizioneMatrice.exe
+```
+
+**From the MSYS2 UCRT64 terminal:**
+
+```
+./"$name.exe"
+```
+
+**Development environment:**
+
+- Visual Studio Code
+- GCC through MSYS2 UCRT64
+- C11 standard
+- Windows
+
+**Category:**
+
+Exercise
