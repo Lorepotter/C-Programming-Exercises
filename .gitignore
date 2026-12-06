@@ -1,0 +1,12 @@
+﻿# File temporanei di compilazione
+*.o
+*.obj
+*.pdb
+*.ilk
+
+# File temporanei di Visual Studio
+.vs/
+
+# File temporanei di Windows
+Thumbs.db
+Desktop.ini
