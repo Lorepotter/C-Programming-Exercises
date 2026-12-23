@@ -120,76 +120,77 @@ Ogni cartella contiene:
 
 | Esercizio | Categoria |
 |---|---|
-| `ES.01_AnalisiInput` | Esercitazione |
-| `ES.02_TrovaMassimo` | Esercitazione |
-| `ES.03_ParteInteraFrazionaria` | Esercitazione |
-| `ES.04_QuozienteResto` | Esercitazione |
-| `ES.05_VerificaBisestile` | Esercitazione |
-| `ES.06_ClassificazioneCarattere` | Esercitazione |
-| `ES.07_CifraBinaria` | Esercitazione |
-| `ES.08_PotenzaDue` | Esercitazione |
-| `ES.09_ContaCifre` | Esercitazione |
-| `ES.10_NumeroMinimo` | Esercitazione |
-| `ES.11_NumeroInvertito` | Esercitazione |
-| `ES.12_QuozientePerSomme` | Esercitazione |
-| `ES.13_VerificaParita` | Esercitazione |
-| `ES.14_CalcoloFattoriale` | Esercitazione |
-| `ES.15_TrovaDivisori` | Esercitazione |
-| `ES.16_CalcoloMCM` | Esercitazione |
-| `ES.17_SommaDoppi` | Esercitazione |
-| `ES.18_CinqueDivisioniIntere` | Esercitazione |
-| `ES.19_StampaNumeriProgressiva` | Esercitazione |
-| `ES.20_RicercaMultiplo` | Esercitazione |
-| `ES.21_SommaDieciNumeri` | Esercitazione |
-| `ES.22_ContaDivisori` | Esercitazione |
-| `ES.23_VerificaSePrimo` | Esercitazione |
-| `ES.24_StampaSequenzaInversa` | Esercitazione |
-| `ES.25_TrovaMassimoVettore` | Esercitazione |
-| `ES.26_RicercaNumeriPrimi` | Esercitazione |
-| `ES.27_FrequenzaCifreNumero` | Esercitazione |
-| `ES.28_ContaDivisoriCinqueNumeri` | Esercitazione |
-| `ES.29_DivisioniMultiple` | Esercitazione |
-| `ES.30_TrasposizioneMatrice` | Esercitazione |
-| `ES.31_CalcoloMCD` | Esercitazione |
-| `ES.32_FrazioniMinimiTermini` | Esercitazione |
-| `ES.33_RicercaColonnaMassima` | Esercitazione |
-| `ES.34_SommaRighe` | Esercitazione |
-| `ES.35_MediaColonne` | Esercitazione |
-| `ES.36_DaBinarioADecimale` | Esercitazione |
-| `ES.37_DaBinarioADecimalePotenza2` | Esercitazione |
-| `ES.38_ProdottoScalareMatriceVettore` | Esercitazione |
-| `ES.39_RicercaCarattere` | Esercitazione |
-| `ES.40_InvertiMaiuscoleMinuscole` | Esercitazione |
-| `ES.41_AnagrammaCasuale` | Esercitazione |
-| `ES.42_ParolaInvertita` | Esercitazione |
-| `ES.43_OccorrenzaLettereAlfabeto` | Esercitazione |
-| `ES.44_ConfrontoParole` | Esercitazione |
-| `ES.45_ConfrontoSequenzaParole` | Esercitazione |
-| `ES.46_CalcoloMediaDueNumeri` | Esercitazione |
-| `ES.47_RicercaNumeriPrimiInferioreSuperiore` | Esercitazione |
-| `ES.48_MassimoNumeroDivisori` | Esercitazione |
-| `ES.49_RiduzioneFrazioniAiMinimiTermini` | Esercitazione |
-| `ES.50_RicercaMassimoVettore` | Esercitazione |
-| `ES.51_RicercaMassimoMatrice` | Esercitazione |
-| `ES.52_RicercaNumeriPrimiInferioreSuperiorePuntatori` | Esercitazione |
-| `ES.53_DivisionePerSommePuntatori` | Esercitazione |
-| `ES.54_SommaRigheMatrice` | Esercitazione |
-| `ES.55_SommaRigheMatricePositiviNegativi` | Esercitazione |
-| `ES.56_GenerazioneVettoreOrdinato` | Esercitazione |
-| `ES.57_GestioneVettoreOrdinato` | Esercitazione |
-| `ES.58_InserimentoCognomi` | Esercitazione |
-| `ES.59_GestioneElencoCognomi` | Esercitazione |
-| `ES.60_TrasformazioneGeometrica` | Esercitazione |
-| `ES.61_CalcoloPerimetroTriangolo` | Esercitazione |
-| `ES.62_OrarioPrecedenteSuccessivo` | Esercitazione |
-| `ES.63_GiocoTris` | Esercitazione |
-| `ES.64_PariDispariDa100` | Esercizio di programmazione |
-| `ES.65_Generazione5NumeriNegativi` | Esercizio di programmazione |
-ES.66_InversioneFraseMaiuscoleMinuscole Esercizio di programmazione
-| `ES.67_ConfrontoSommePariDispariRiga` | Esercizio di programmazione |
-| `ES.68_ConfrontoOreIntervallo` | Esercizio di programmazione |
-| `ES.69_GestioneTemperatureGiornaliere` | Approfondimento personale |
-| `ES.70_GestioneCatenaCinema` | Approfondimento personale |
+| [ES.01_AnalisiInput](./ES.01_AnalisiInput/) | Esercitazione |
+| [ES.02_TrovaMassimo](./ES.02_TrovaMassimo/) | Esercitazione |
+| [ES.03_ParteInteraFrazionaria](./ES.03_ParteInteraFrazionaria/) | Esercitazione |
+| [ES.04_QuozienteResto](./ES.04_QuozienteResto/) | Esercitazione |
+| [ES.05_VerificaBisestile](./ES.05_VerificaBisestile/) | Esercitazione |
+| [ES.06_ClassificazioneCarattere](./ES.06_ClassificazioneCarattere/) | Esercitazione |
+| [ES.07_CifraBinaria](./ES.07_CifraBinaria/) | Esercitazione |
+| [ES.08_PotenzaDue](./ES.08_PotenzaDue/) | Esercitazione |
+| [ES.09_ContaCifre](./ES.09_ContaCifre/) | Esercitazione |
+| [ES.10_NumeroMinimo](./ES.10_NumeroMinimo/) | Esercitazione |
+| [ES.11_NumeroInvertito](./ES.11_NumeroInvertito/) | Esercitazione |
+| [ES.12_QuozientePerSomme](./ES.12_QuozientePerSomme/) | Esercitazione |
+| [ES.13_VerificaParita](./ES.13_VerificaParita/) | Esercitazione |
+| [ES.14_CalcoloFattoriale](./ES.14_CalcoloFattoriale/) | Esercitazione |
+| [ES.15_TrovaDivisori](./ES.15_TrovaDivisori/) | Esercitazione |
+| [ES.16_CalcoloMCM](./ES.16_CalcoloMCM/) | Esercitazione |
+| [ES.17_SommaDoppi](./ES.17_SommaDoppi/) | Esercitazione |
+| [ES.18_CinqueDivisioniIntere](./ES.18_CinqueDivisioniIntere/) | Esercitazione |
+| [ES.19_StampaNumeriProgressiva](./ES.19_StampaNumeriProgressiva/) | Esercitazione |
+| [ES.20_RicercaMultiplo](./ES.20_RicercaMultiplo/) | Esercitazione |
+| [ES.21_SommaDieciNumeri](./ES.21_SommaDieciNumeri/) | Esercitazione |
+| [ES.22_ContaDivisori](./ES.22_ContaDivisori/) | Esercitazione |
+| [ES.23_VerificaSePrimo](./ES.23_VerificaSePrimo/) | Esercitazione |
+| [ES.24_StampaSequenzaInversa](./ES.24_StampaSequenzaInversa/) | Esercitazione |
+| [ES.25_TrovaMassimoVettore](./ES.25_TrovaMassimoVettore/) | Esercitazione |
+| [ES.26_RicercaNumeriPrimi](./ES.26_RicercaNumeriPrimi/) | Esercitazione |
+| [ES.27_FrequenzaCifreNumero](./ES.27_FrequenzaCifreNumero/) | Esercitazione |
+| [ES.28_ContaDivisoriCinqueNumeri](./ES.28_ContaDivisoriCinqueNumeri/) | Esercitazione |
+| [ES.29_DivisioniMultiple](./ES.29_DivisioniMultiple/) | Esercitazione |
+| [ES.30_TrasposizioneMatrice](./ES.30_TrasposizioneMatrice/) | Esercitazione |
+| [ES.31_CalcoloMCD](./ES.31_CalcoloMCD/) | Esercitazione |
+| [ES.32_FrazioniMinimiTermini](./ES.32_FrazioniMinimiTermini/) | Esercitazione |
+| [ES.33_RicercaColonnaMassima](./ES.33_RicercaColonnaMassima/) | Esercitazione |
+| [ES.34_SommaRighe](./ES.34_SommaRighe/) | Esercitazione |
+| [ES.35_MediaColonne](./ES.35_MediaColonne/) | Esercitazione |
+| [ES.36_DaBinarioADecimale](./ES.36_DaBinarioADecimale/) | Esercitazione |
+| [ES.37_DaBinarioADecimalePotenza2](./ES.37_DaBinarioADecimalePotenza2/) | Esercitazione |
+| [ES.38_ProdottoScalareMatriceVettore](./ES.38_ProdottoScalareMatriceVettore/) | Esercitazione |
+| [ES.39_RicercaCarattere](./ES.39_RicercaCarattere/) | Esercitazione |
+| [ES.40_InvertiMaiuscoleMinuscole](./ES.40_InvertiMaiuscoleMinuscole/) | Esercitazione |
+| [ES.41_AnagrammaCasuale](./ES.41_AnagrammaCasuale/) | Esercitazione |
+| [ES.42_ParolaInvertita](./ES.42_ParolaInvertita/) | Esercitazione |
+| [ES.43_OccorrenzaLettereAlfabeto](./ES.43_OccorrenzaLettereAlfabeto/) | Esercitazione |
+| [ES.44_ConfrontoParole](./ES.44_ConfrontoParole/) | Esercitazione |
+| [ES.45_ConfrontoSequenzaParole](./ES.45_ConfrontoSequenzaParole/) | Esercitazione |
+| [ES.46_CalcoloMediaDueNumeri](./ES.46_CalcoloMediaDueNumeri/) | Esercitazione |
+| [ES.47_RicercaNumeriPrimiInferioreSuperiore](./ES.47_RicercaNumeriPrimiInferioreSuperiore/) | Esercitazione |
+| [ES.48_MassimoNumeroDivisori](./ES.48_MassimoNumeroDivisori/) | Esercitazione |
+| [ES.49_RiduzioneFrazioniAiMinimiTermini](./ES.49_RiduzioneFrazioniAiMinimiTermini/) | Esercitazione |
+| [ES.50_RicercaMassimoVettore](./ES.50_RicercaMassimoVettore/) | Esercitazione |
+| [ES.51_RicercaMassimoMatrice](./ES.51_RicercaMassimoMatrice/) | Esercitazione |
+| [ES.52_RicercaNumeriPrimiInferioreSuperiorePuntatori](./ES.52_RicercaNumeriPrimiInferioreSuperiorePuntatori/) | Esercitazione |
+| [ES.53_DivisionePerSommePuntatori](./ES.53_DivisionePerSommePuntatori/) | Esercitazione |
+| [ES.54_SommaRigheMatrice](./ES.54_SommaRigheMatrice/) | Esercitazione |
+| [ES.55_SommaRigheMatricePositiviNegativi](./ES.55_SommaRigheMatricePositiviNegativi/) | Esercitazione |
+| [ES.56_GenerazioneVettoreOrdinato](./ES.56_GenerazioneVettoreOrdinato/) | Esercitazione |
+| [ES.57_GestioneVettoreOrdinato](./ES.57_GestioneVettoreOrdinato/) | Esercitazione |
+| [ES.58_InserimentoCognomi](./ES.58_InserimentoCognomi/) | Esercitazione |
+| [ES.59_GestioneElencoCognomi](./ES.59_GestioneElencoCognomi/) | Esercitazione |
+| [ES.60_TrasformazioneGeometrica](./ES.60_TrasformazioneGeometrica/) | Esercitazione |
+| [ES.61_CalcoloPerimetroTriangolo](./ES.61_CalcoloPerimetroTriangolo/) | Esercitazione |
+| [ES.62_OrarioPrecedenteSuccessivo](./ES.62_OrarioPrecedenteSuccessivo/) | Esercitazione |
+| [ES.63_GiocoTris](./ES.63_GiocoTris/) | Esercitazione |
+| [ES.64_PariDispariDa100](./ES.64_PariDispariDa100/) | Esercizio di programmazione |
+| [ES.65_Generazione5NumeriNegativi](./ES.65_Generazione5NumeriNegativi/) | Esercizio di programmazione |
+| [ES.66_InversioneFraseMaiuscoleMinuscole](./ES.66_InversioneFraseMaiuscoleMinuscole/) | Esercizio di programmazione |
+| [ES.67_ConfrontoSommePariDispariRiga](./ES.67_ConfrontoSommePariDispariRiga/) | Esercizio di programmazione |
+| [ES.68_ConfrontoOreIntervallo](./ES.68_ConfrontoOreIntervallo/) | Esercizio di programmazione |
+| [ES.69_GestioneTemperatureGiornaliere](./ES.69_GestioneTemperatureGiornaliere/) | Approfondimento personale |
+| [ES.70_GestioneCatenaCinema](./ES.70_GestioneCatenaCinema/) | Approfondimento personale |
+
 ### Note sulla compilazione
 
 I programmi sono stati compilati utilizzando GCC nell'ambiente MSYS2 UCRT64, specificando lo standard ISO C11 e abilitando le opzioni di segnalazione dei warning.
@@ -307,76 +308,76 @@ The collection is organized into separate folders, one for each exercise. Each f
 
 | Exercise | Category |
 |---|---|
-| `ES.01_AnalisiInput` | Exercise |
-| `ES.02_TrovaMassimo` | Exercise |
-| `ES.03_ParteInteraFrazionaria` | Exercise |
-| `ES.04_QuozienteResto` | Exercise |
-| `ES.05_VerificaBisestile` | Exercise |
-| `ES.06_ClassificazioneCarattere` | Exercise |
-| `ES.07_CifraBinaria` | Exercise |
-| `ES.08_PotenzaDue` | Exercise |
-| `ES.09_ContaCifre` | Exercise |
-| `ES.10_NumeroMinimo` | Exercise |
-| `ES.11_NumeroInvertito` | Exercise |
-| `ES.12_QuozientePerSomme` | Exercise |
-| `ES.13_VerificaParita` | Exercise |
-| `ES.14_CalcoloFattoriale` | Exercise |
-| `ES.15_TrovaDivisori` | Exercise |
-| `ES.16_CalcoloMCM` | Exercise |
-| `ES.17_SommaDoppi` | Exercise |
-| `ES.18_CinqueDivisioniIntere` | Exercise |
-| `ES.19_StampaNumeriProgressiva` | Exercise |
-| `ES.20_RicercaMultiplo` | Exercise |
-| `ES.21_SommaDieciNumeri` | Exercise |
-| `ES.22_ContaDivisori` | Exercise |
-| `ES.23_VerificaSePrimo` | Exercise |
-| `ES.24_StampaSequenzaInversa` | Exercise |
-| `ES.25_TrovaMassimoVettore` | Exercise |
-| `ES.26_RicercaNumeriPrimi` | Exercise |
-| `ES.27_FrequenzaCifreNumero` | Exercise |
-| `ES.28_ContaDivisoriCinqueNumeri` | Exercise |
-| `ES.29_DivisioniMultiple` | Exercise |
-| `ES.30_TrasposizioneMatrice` | Exercise |
-| `ES.31_CalcoloMCD` | Exercise |
-| `ES.32_FrazioniMinimiTermini` | Exercise |
-| `ES.33_RicercaColonnaMassima` | Exercise |
-| `ES.34_SommaRighe` | Exercise |
-| `ES.35_MediaColonne` | Exercise |
-| `ES.36_DaBinarioADecimale` | Exercise |
-| `ES.37_DaBinarioADecimalePotenza2` | Exercise |
-| `ES.38_ProdottoScalareMatriceVettore` | Exercise |
-| `ES.39_RicercaCarattere` | Exercise |
-| `ES.40_InvertiMaiuscoleMinuscole` | Exercise |
-| `ES.41_AnagrammaCasuale` | Exercise |
-| `ES.42_ParolaInvertita` | Exercise |
-| `ES.43_OccorrenzaLettereAlfabeto` | Exercise |
-| `ES.44_ConfrontoParole` | Exercise |
-| `ES.45_ConfrontoSequenzaParole` | Exercise |
-| `ES.46_CalcoloMediaDueNumeri` | Exercise |
-| `ES.47_RicercaNumeriPrimiInferioreSuperiore` | Exercise |
-| `ES.48_MassimoNumeroDivisori` | Exercise |
-| `ES.49_RiduzioneFrazioniAiMinimiTermini` | Exercise |
-| `ES.50_RicercaMassimoVettore` | Exercise |
-| `ES.51_RicercaMassimoMatrice` | Exercise |
-| `ES.52_RicercaNumeriPrimiInferioreSuperiorePuntatori` | Exercise |
-| `ES.53_DivisionePerSommePuntatori` | Exercise |
-| `ES.54_SommaRigheMatrice` | Exercise |
-| `ES.55_SommaRigheMatricePositiviNegativi` | Exercise |
-| `ES.56_GenerazioneVettoreOrdinato` | Exercise |
-| `ES.57_GestioneVettoreOrdinato` | Exercise |
-| `ES.58_InserimentoCognomi` | Exercise |
-| `ES.59_GestioneElencoCognomi` | Exercise |
-| `ES.60_TrasformazioneGeometrica` | Exercise |
-| `ES.61_CalcoloPerimetroTriangolo` | Exercise |
-| `ES.62_OrarioPrecedenteSuccessivo` | Exercise |
-| `ES.63_GiocoTris` | Exercise |
-| `ES.64_PariDispariDa100` | Programming exercise |
-| `ES.65_Generazione5NumeriNegativi` | Programming exercise |
-| `ES.66_InversioneFraseMaiuscoleMinuscole` | Programming exercise |
-| `ES.67_ConfrontoSommePariDispariRiga` | Programming exercise |
-| `ES.68_ConfrontoOreIntervallo` | Programming exercise |
-| `ES.69_GestioneTemperatureGiornaliere` | Personal further study |
-| `ES.70_GestioneCatenaCinema` | Personal further study |
+| [ES.01_AnalisiInput](./ES.01_AnalisiInput/) | Exercise |
+| [ES.02_TrovaMassimo](./ES.02_TrovaMassimo/) | Exercise |
+| [ES.03_ParteInteraFrazionaria](./ES.03_ParteInteraFrazionaria/) | Exercise |
+| [ES.04_QuozienteResto](./ES.04_QuozienteResto/) | Exercise |
+| [ES.05_VerificaBisestile](./ES.05_VerificaBisestile/) | Exercise |
+| [ES.06_ClassificazioneCarattere](./ES.06_ClassificazioneCarattere/) | Exercise |
+| [ES.07_CifraBinaria](./ES.07_CifraBinaria/) | Exercise |
+| [ES.08_PotenzaDue](./ES.08_PotenzaDue/) | Exercise |
+| [ES.09_ContaCifre](./ES.09_ContaCifre/) | Exercise |
+| [ES.10_NumeroMinimo](./ES.10_NumeroMinimo/) | Exercise |
+| [ES.11_NumeroInvertito](./ES.11_NumeroInvertito/) | Exercise |
+| [ES.12_QuozientePerSomme](./ES.12_QuozientePerSomme/) | Exercise |
+| [ES.13_VerificaParita](./ES.13_VerificaParita/) | Exercise |
+| [ES.14_CalcoloFattoriale](./ES.14_CalcoloFattoriale/) | Exercise |
+| [ES.15_TrovaDivisori](./ES.15_TrovaDivisori/) | Exercise |
+| [ES.16_CalcoloMCM](./ES.16_CalcoloMCM/) | Exercise |
+| [ES.17_SommaDoppi](./ES.17_SommaDoppi/) | Exercise |
+| [ES.18_CinqueDivisioniIntere](./ES.18_CinqueDivisioniIntere/) | Exercise |
+| [ES.19_StampaNumeriProgressiva](./ES.19_StampaNumeriProgressiva/) | Exercise |
+| [ES.20_RicercaMultiplo](./ES.20_RicercaMultiplo/) | Exercise |
+| [ES.21_SommaDieciNumeri](./ES.21_SommaDieciNumeri/) | Exercise |
+| [ES.22_ContaDivisori](./ES.22_ContaDivisori/) | Exercise |
+| [ES.23_VerificaSePrimo](./ES.23_VerificaSePrimo/) | Exercise |
+| [ES.24_StampaSequenzaInversa](./ES.24_StampaSequenzaInversa/) | Exercise |
+| [ES.25_TrovaMassimoVettore](./ES.25_TrovaMassimoVettore/) | Exercise |
+| [ES.26_RicercaNumeriPrimi](./ES.26_RicercaNumeriPrimi/) | Exercise |
+| [ES.27_FrequenzaCifreNumero](./ES.27_FrequenzaCifreNumero/) | Exercise |
+| [ES.28_ContaDivisoriCinqueNumeri](./ES.28_ContaDivisoriCinqueNumeri/) | Exercise |
+| [ES.29_DivisioniMultiple](./ES.29_DivisioniMultiple/) | Exercise |
+| [ES.30_TrasposizioneMatrice](./ES.30_TrasposizioneMatrice/) | Exercise |
+| [ES.31_CalcoloMCD](./ES.31_CalcoloMCD/) | Exercise |
+| [ES.32_FrazioniMinimiTermini](./ES.32_FrazioniMinimiTermini/) | Exercise |
+| [ES.33_RicercaColonnaMassima](./ES.33_RicercaColonnaMassima/) | Exercise |
+| [ES.34_SommaRighe](./ES.34_SommaRighe/) | Exercise |
+| [ES.35_MediaColonne](./ES.35_MediaColonne/) | Exercise |
+| [ES.36_DaBinarioADecimale](./ES.36_DaBinarioADecimale/) | Exercise |
+| [ES.37_DaBinarioADecimalePotenza2](./ES.37_DaBinarioADecimalePotenza2/) | Exercise |
+| [ES.38_ProdottoScalareMatriceVettore](./ES.38_ProdottoScalareMatriceVettore/) | Exercise |
+| [ES.39_RicercaCarattere](./ES.39_RicercaCarattere/) | Exercise |
+| [ES.40_InvertiMaiuscoleMinuscole](./ES.40_InvertiMaiuscoleMinuscole/) | Exercise |
+| [ES.41_AnagrammaCasuale](./ES.41_AnagrammaCasuale/) | Exercise |
+| [ES.42_ParolaInvertita](./ES.42_ParolaInvertita/) | Exercise |
+| [ES.43_OccorrenzaLettereAlfabeto](./ES.43_OccorrenzaLettereAlfabeto/) | Exercise |
+| [ES.44_ConfrontoParole](./ES.44_ConfrontoParole/) | Exercise |
+| [ES.45_ConfrontoSequenzaParole](./ES.45_ConfrontoSequenzaParole/) | Exercise |
+| [ES.46_CalcoloMediaDueNumeri](./ES.46_CalcoloMediaDueNumeri/) | Exercise |
+| [ES.47_RicercaNumeriPrimiInferioreSuperiore](./ES.47_RicercaNumeriPrimiInferioreSuperiore/) | Exercise |
+| [ES.48_MassimoNumeroDivisori](./ES.48_MassimoNumeroDivisori/) | Exercise |
+| [ES.49_RiduzioneFrazioniAiMinimiTermini](./ES.49_RiduzioneFrazioniAiMinimiTermini/) | Exercise |
+| [ES.50_RicercaMassimoVettore](./ES.50_RicercaMassimoVettore/) | Exercise |
+| [ES.51_RicercaMassimoMatrice](./ES.51_RicercaMassimoMatrice/) | Exercise |
+| [ES.52_RicercaNumeriPrimiInferioreSuperiorePuntatori](./ES.52_RicercaNumeriPrimiInferioreSuperiorePuntatori/) | Exercise |
+| [ES.53_DivisionePerSommePuntatori](./ES.53_DivisionePerSommePuntatori/) | Exercise |
+| [ES.54_SommaRigheMatrice](./ES.54_SommaRigheMatrice/) | Exercise |
+| [ES.55_SommaRigheMatricePositiviNegativi](./ES.55_SommaRigheMatricePositiviNegativi/) | Exercise |
+| [ES.56_GenerazioneVettoreOrdinato](./ES.56_GenerazioneVettoreOrdinato/) | Exercise |
+| [ES.57_GestioneVettoreOrdinato](./ES.57_GestioneVettoreOrdinato/) | Exercise |
+| [ES.58_InserimentoCognomi](./ES.58_InserimentoCognomi/) | Exercise |
+| [ES.59_GestioneElencoCognomi](./ES.59_GestioneElencoCognomi/) | Exercise |
+| [ES.60_TrasformazioneGeometrica](./ES.60_TrasformazioneGeometrica/) | Exercise |
+| [ES.61_CalcoloPerimetroTriangolo](./ES.61_CalcoloPerimetroTriangolo/) | Exercise |
+| [ES.62_OrarioPrecedenteSuccessivo](./ES.62_OrarioPrecedenteSuccessivo/) | Exercise |
+| [ES.63_GiocoTris](./ES.63_GiocoTris/) | Exercise |
+| [ES.64_PariDispariDa100](./ES.64_PariDispariDa100/) | Programming exercise |
+| [ES.65_Generazione5NumeriNegativi](./ES.65_Generazione5NumeriNegativi/) | Programming exercise |
+| [ES.66_InversioneFraseMaiuscoleMinuscole](./ES.66_InversioneFraseMaiuscoleMinuscole/) | Programming exercise |
+| [ES.67_ConfrontoSommePariDispariRiga](./ES.67_ConfrontoSommePariDispariRiga/) | Programming exercise |
+| [ES.68_ConfrontoOreIntervallo](./ES.68_ConfrontoOreIntervallo/) | Programming exercise |
+| [ES.69_GestioneTemperatureGiornaliere](./ES.69_GestioneTemperatureGiornaliere/) | Personal further study |
+| [ES.70_GestioneCatenaCinema](./ES.70_GestioneCatenaCinema/) | Personal further study |
 
 ### Compilation notes
 
