@@ -22,6 +22,10 @@ La raccolta comprende esercitazioni svolte durante il corso, esercizi di program
 - **Insegnamento:** Elementi di Informatica e Programmazione
 - **Anno accademico:** 2023/2024
 - **Periodo:** Primo Anno - Primo Semestre
+- **Linguaggio:** C
+- **Ambiente di sviluppo:** Visual Studio Code
+- **Language:** C
+- **Development environment:** Visual Studio Code
 
 ### Tecnologie e strumenti utilizzati
 
