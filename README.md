@@ -2,12 +2,11 @@
 ## Versione italiana
 
 ### Elementi di Informatica e Programmazione – Linguaggio C
+### Descrizione
 
 Raccolta di esercizi e approfondimenti realizzati in linguaggio C nell'ambito del percorso universitario di Ingegneria delle Tecnologie per l'Impresa Digitale presso l'Università degli Studi di Brescia.
 
 La repository documenta il percorso di apprendimento e applicazione dei principali concetti della programmazione procedurale, attraverso esercitazioni, attività di programmazione e approfondimenti di complessità crescente.
-
-### Descrizione
 
 La repository raccoglie 70 programmi realizzati in linguaggio C durante il percorso di apprendimento universitario e successivamente ampliati con ulteriori attività di approfondimento.
 
@@ -24,8 +23,6 @@ La raccolta comprende esercitazioni svolte durante il corso, esercizi di program
 - **Periodo:** Primo Anno - Primo Semestre
 - **Linguaggio:** C
 - **Ambiente di sviluppo:** Visual Studio Code
-- **Language:** C
-- **Development environment:** Visual Studio Code
 
 ### Tecnologie e strumenti utilizzati
 
@@ -208,12 +205,11 @@ Il codice sorgente .c rappresenta il riferimento principale per lo studio, la co
 ## English version
 
 ### Elements of Computer Science and Programming – C Language
+### Overview
 
 A collection of exercises and further studies written in the C programming language as part of the university degree programme in Digital Business Technologies Engineering at the University of Brescia.
 
 The repository documents the learning process and the application of the main concepts of procedural programming through exercises, programming activities and further studies of increasing complexity.
-
-### Overview
 
 The repository contains 70 C programs developed during the university learning process and subsequently expanded with additional activities. The exercises cover problems of increasing difficulty and apply the main constructs of the C language, from basic operations to data structures, string handling, pointers and more complex problems.
 
