@@ -1,7 +1,7 @@
 # C Programming Exercises Collection
 ## Versione italiana
 
-### Elementi di Informatica e Programmazione – Linguaggio C
+### Elementi di Informatica e Programmazione – Esercizi di Programmazione in C 
 ### Descrizione
 
 Raccolta di esercizi e approfondimenti realizzati in linguaggio C nell'ambito del percorso universitario di Ingegneria delle Tecnologie per l'Impresa Digitale presso l'Università degli Studi di Brescia.
@@ -204,7 +204,7 @@ Il codice sorgente .c rappresenta il riferimento principale per lo studio, la co
 
 ## English version
 
-### Elements of Computer Science and Programming – C Language
+### Elements of Computer Science and Programming – C Programming Exercises
 ### Overview
 
 A collection of exercises and further studies written in the C programming language as part of the university degree programme in Digital Business Technologies Engineering at the University of Brescia.
